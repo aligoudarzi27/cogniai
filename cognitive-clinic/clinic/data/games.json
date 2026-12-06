@@ -1,0 +1,4074 @@
+{
+ "meta": {
+  "schema_version": 2,
+  "status": "expert_draft_unvalidated",
+  "scale_note": "weightهای مهارت پیش‌فرض کارشناسی (۰ تا ۱) هستند، نه اندازه‌گیری. پیش از استفادهٔ بالینی باید توسط متخصص نوروسایکولوژی بازبینی شوند.",
+  "evidence_scale": {
+   "strong": "قوی: چندین مطالعه/فراتحلیل همسو، یا پارادایم کلاسیک و پراستفاده برای همان سازه",
+   "moderate": "متوسط: شواهد همسو اما محدود، همبستگی، یا برگرفته از سازه‌های نزدیک",
+   "limited": "محدود: روایی ظاهری یا استنتاج از تحلیل تکلیف؛ شواهد مستقیم اندک",
+   "expert_opinion": "نظر کارشناسی: بدون آزمون تجربی",
+   "not_studied": "بررسی‌نشده: پژوهشی برای این پرسش شناخته نشده است"
+  },
+  "evidence_fields": {
+   "skill_evidence": "شواهد اینکه این تکلیف/بازی آن مهارت را درگیر می‌کند",
+   "brain_regions[].evidence": "کمینهٔ (شواهد درگیری مهارت در این بازی، شواهد پیوند ناحیه با مهارت) — ضعیف‌ترین حلقه تعیین‌کننده است",
+   "evidence.training_transfer": "شواهد اینکه بازی‌کردن/تمرین با آن، مهارت را در زندگی یا یادگیری بهبود می‌دهد",
+   "modifications[].ingredient_evidence": "شواهد برای «جزء فعال» (مثلاً آموزش صریح املا) مستقل از بازی",
+   "modifications[].wrapper_evidence": "شواهد برای خودِ قالب بازی‌شده؛ همیشه حداکثر limited/expert_opinion چون آزمون تجربی روی این قالب‌ها شناخته نیست",
+   "modifications[].targets": "عنصر اول = مهارت اصلی که «جزء فعال» مستقیماً به آن می‌پردازد و ingredient_evidence فقط دربارهٔ همان است؛ عناصر بعدی اثرات ثانویه‌اند و از آن شواهد بهره نمی‌برند"
+  },
+  "treatment_claim_policy_fa": "هیچ «هک بازی» نباید به‌عنوان درمان اثبات‌شده معرفی شود. شواهد (در صورت وجود) برای جزء فعال مداخله است، نه برای قالب بازی؛ اثربخشی خود این بازی‌ها بر اختلال یادگیری ادعا نمی‌شود.",
+  "population_caveat_fa": "بیشتر شواهد تصویربرداری و مداخله از بزرگسالان یا کودکان غرب‌آسیا/غربی و خط‌های الفبایی (مثل انگلیسی) است؛ دادهٔ رشدی تصویربرداری برای کودکان فارسی‌زبان بسیار اندک است. نواحی مغز، همبستگی‌های سطح گروه‌اند؛ نه ابزار تشخیص یا تفسیر مغز یک کودک.",
+  "availability_note": "availability (common/moderate/clinical_set) تخمین کارشناسی از دسترسی در ایران است و راستی‌آزمایی نشده.",
+  "domains": {
+   "reading": "خواندن",
+   "spelling": "املا",
+   "handwriting": "دست‌خط",
+   "writing": "نوشتار",
+   "math": "ریاضی",
+   "attention": "توجه و خودتنظیمی",
+   "language": "زبان و درک شنیداری",
+   "motor": "حرکت"
+  },
+  "key_references": [
+   {
+    "id": "miyake2000",
+    "citation": "Miyake A, et al. (2000). The unity and diversity of executive functions and their contributions to complex 'frontal lobe' tasks. Cognitive Psychology 41(1):49-100.",
+    "supports": "سه مؤلفهٔ اجرایی: بازداری، جابه‌جایی، به‌روزرسانی"
+   },
+   {
+    "id": "diamond2013",
+    "citation": "Diamond A (2013). Executive functions. Annual Review of Psychology 64:135-168.",
+    "supports": "مرور کارکردهای اجرایی"
+   },
+   {
+    "id": "diamond_lee2011",
+    "citation": "Diamond A, Lee K (2011). Interventions shown to aid executive function development in children 4 to 12 years old. Science 333(6045):959-964.",
+    "supports": "مداخلات مؤثر بر رشد کارکرد اجرایی"
+   },
+   {
+    "id": "stroop1935",
+    "citation": "Stroop JR (1935). Studies of interference in serial verbal reactions. Journal of Experimental Psychology 18(6):643-662.",
+    "supports": "تکلیف استروپ"
+   },
+   {
+    "id": "macleod1991",
+    "citation": "MacLeod CM (1991). Half a century of research on the Stroop effect: an integrative review. Psychological Bulletin 109(2):163-203.",
+    "supports": "مرور اثر استروپ"
+   },
+   {
+    "id": "shallice1982",
+    "citation": "Shallice T (1982). Specific impairments of planning. Philosophical Transactions of the Royal Society B 298(1089):199-209.",
+    "supports": "تکلیف‌های برج و برنامه‌ریزی"
+   },
+   {
+    "id": "goel_grafman1995",
+    "citation": "Goel V, Grafman J (1995). Are the frontal lobes implicated in 'planning' functions? Interpreting data from the Tower of Hanoi. Neuropsychologia 33(5):623-642.",
+    "supports": "ماهیت برج هانوی و حرکات خلاف‌شهود"
+   },
+   {
+    "id": "owen2005",
+    "citation": "Owen AM, et al. (2005). N-back working memory paradigm: a meta-analysis of normative functional neuroimaging studies. Human Brain Mapping 25(1):46-59.",
+    "supports": "فراتحلیل تصویربرداری حافظهٔ کاری"
+   },
+   {
+    "id": "aron2014",
+    "citation": "Aron AR, Robbins TW, Poldrack RA (2014). Inhibition and the right inferior frontal cortex: one decade on. Trends in Cognitive Sciences 18(4):177-185.",
+    "supports": "بازداری و rIFG"
+   },
+   {
+    "id": "langner_eickhoff2013",
+    "citation": "Langner R, Eickhoff SB (2013). Sustaining attention to simple tasks: a meta-analytic review of the neural mechanisms of vigilant attention. Psychological Bulletin 139(4):870-900.",
+    "supports": "توجه پایدار"
+   },
+   {
+    "id": "dehaene2003",
+    "citation": "Dehaene S, Piazza M, Pinel P, Cohen L (2003). Three parietal circuits for number processing. Cognitive Neuropsychology 20(3-6):487-506.",
+    "supports": "IPS و پردازش عدد"
+   },
+   {
+    "id": "richlan2009",
+    "citation": "Richlan F, Kronbichler M, Wimmer H (2009). Functional abnormalities in the dyslexic brain: a quantitative meta-analysis of neuroimaging studies. Human Brain Mapping 30(10):3299-3308.",
+    "supports": "نواحی چپ در خواندن/دیسلکسی (عمدتاً خطوط الفبایی)"
+   },
+   {
+    "id": "dehaene_cohen2011",
+    "citation": "Dehaene S, Cohen L (2011). The unique role of the visual word form area in reading. Trends in Cognitive Sciences 15(6):254-262.",
+    "supports": "VWFA"
+   },
+   {
+    "id": "price_devlin2011",
+    "citation": "Price CJ, Devlin JT (2011). The interactive account of ventral occipitotemporal contributions to reading. Trends in Cognitive Sciences 15(6):246-253.",
+    "supports": "دیدگاه مخالف اختصاصی‌بودن VWFA"
+   },
+   {
+    "id": "simons2016",
+    "citation": "Simons DJ, et al. (2016). Do 'brain-training' programs work? Psychological Science in the Public Interest 17(3):103-186.",
+    "supports": "شواهد ضعیف انتقال دور آموزش مغزی"
+   },
+   {
+    "id": "melbylervag_hulme2013",
+    "citation": "Melby-Lervag M, Hulme C (2013). Is working memory training effective? A meta-analytic review. Developmental Psychology 49(2):270-291.",
+    "supports": "انتقال محدود آموزش حافظهٔ کاری"
+   },
+   {
+    "id": "sala_gobet2016",
+    "citation": "Sala G, Gobet F (2016). Do the benefits of chess instruction transfer to academic and cognitive skills? A meta-analysis. Educational Research Review 18:46-57.",
+    "supports": "انتقال محدود آموزش شطرنج"
+   },
+   {
+    "id": "ramani_siegler2008",
+    "citation": "Ramani GB, Siegler RS (2008). Promoting broad and stable improvements in low-income children's numerical knowledge through playing number board games. Child Development 79(2):375-394.",
+    "supports": "بازی تخته‌ای عددی خطی"
+   },
+   {
+    "id": "siegler_ramani2009",
+    "citation": "Siegler RS, Ramani GB (2009). Playing linear number board games - but not circular ones - improves low-income preschoolers' numerical understanding. Journal of Educational Psychology 101(3):545-560.",
+    "supports": "تخته خطی در برابر حلقوی"
+   },
+   {
+    "id": "tominey_mcclelland2011",
+    "citation": "Tominey SL, McClelland MM (2011). Red light, purple light: findings from a randomized trial using circle time games to improve behavioral self-regulation in preschool. Early Education and Development 22(3):489-519.",
+    "supports": "بازی‌های حلقه‌ای بازداری"
+   },
+   {
+    "id": "graham_santangelo2014",
+    "citation": "Graham S, Santangelo T (2014). Does spelling instruction make students better spellers, readers, and writers? A meta-analytic review. Reading and Writing 27(9):1703-1743.",
+    "supports": "آموزش صریح املا"
+   },
+   {
+    "id": "santangelo_graham2016",
+    "citation": "Santangelo T, Graham S (2016). A comprehensive meta-analysis of handwriting instruction. Educational Psychology Review 28(2):225-265.",
+    "supports": "آموزش صریح دست‌خط"
+   },
+   {
+    "id": "ehri2001",
+    "citation": "Ehri LC, et al. (2001). Phonemic awareness instruction helps children learn to read: evidence from the National Reading Panel's meta-analysis. Reading Research Quarterly 36(3):250-287.",
+    "supports": "آموزش آگاهی واجی"
+   },
+   {
+    "id": "levine2012",
+    "citation": "Levine SC, et al. (2012). Early puzzle play: a predictor of preschoolers' spatial transformation skill. Developmental Psychology 48(2):530-542.",
+    "supports": "بازی پازل و مهارت فضایی (همبستگی)"
+   },
+   {
+    "id": "verdine2014",
+    "citation": "Verdine BN, et al. (2014). Deconstructing building blocks: preschoolers' spatial assembly performance relates to early mathematical skills. Child Development 85(3):1062-1076.",
+    "supports": "ساخت‌وساز و ریاضی (همبستگی)"
+   },
+   {
+    "id": "uttal2013",
+    "citation": "Uttal DH, et al. (2013). The malleability of spatial skills: a meta-analysis of training studies. Psychological Bulletin 139(2):352-402.",
+    "supports": "پرورش‌پذیری مهارت‌های فضایی"
+   },
+   {
+    "id": "kohs1920",
+    "citation": "Kohs SC (1920). The block-design tests. Journal of Experimental Psychology 3(5):357-376.",
+    "supports": "آزمون طراحی با مکعب"
+   },
+   {
+    "id": "troyer1997",
+    "citation": "Troyer AK, Moscovitch M, Winocur G (1997). Clustering and switching as two components of verbal fluency. Neuropsychology 11(1):138-146.",
+    "supports": "روانی کلامی: خوشه‌سازی و جابه‌جایی"
+   }
+  ],
+  "references_note": "نشانی کتاب‌شناختی‌ها از حافظه ثبت شده و DOI/PMID عمداً درج نشده است. پیش از ارجاع در خروجی بالینی، با تأییدکنندهٔ ماژول ۳ (PubMed/Crossref) راستی‌آزمایی شوند."
+ },
+ "skills": {
+  "response_inhibition": {
+   "fa": "بازداری پاسخ",
+   "en": "Response inhibition",
+   "family": "executive",
+   "regions": [
+    {
+     "fa": "شکنج پیشانی تحتانی راست (rIFG)",
+     "en": "right inferior frontal gyrus (rIFG)",
+     "evidence": "strong"
+    },
+    {
+     "fa": "قشر کمربندی قدامی (پایش تعارض)",
+     "en": "anterior cingulate cortex (ACC)",
+     "evidence": "strong"
+    },
+    {
+     "fa": "ناحیهٔ پیش‌حرکتی تکمیلی (pre-SMA)",
+     "en": "pre-supplementary motor area (pre-SMA)",
+     "evidence": "moderate"
+    },
+    {
+     "fa": "قشر پیش‌پیشانی پشتی‌جانبی (dlPFC)",
+     "en": "dorsolateral prefrontal cortex (dlPFC)",
+     "evidence": "moderate"
+    }
+   ],
+   "evidence_refs": [
+    "aron2014",
+    "macleod1991"
+   ]
+  },
+  "working_memory_visual": {
+   "fa": "حافظه کاری دیداری–فضایی",
+   "en": "Visuospatial working memory",
+   "family": "executive",
+   "regions": [
+    {
+     "fa": "قشر پیش‌پیشانی پشتی‌جانبی (dlPFC)",
+     "en": "dorsolateral prefrontal cortex (dlPFC)",
+     "evidence": "strong"
+    },
+    {
+     "fa": "شیار داخل آهیانه‌ای و قشر آهیانه‌ای خلفی",
+     "en": "intraparietal sulcus / posterior parietal cortex",
+     "evidence": "strong"
+    }
+   ],
+   "evidence_refs": [
+    "owen2005"
+   ]
+  },
+  "working_memory_auditory": {
+   "fa": "حافظه کاری شنیداری (حلقهٔ واجی)",
+   "en": "Phonological-loop working memory",
+   "family": "executive",
+   "regions": [
+    {
+     "fa": "شکنج پیشانی تحتانی چپ (ناحیهٔ بروکا)",
+     "en": "left inferior frontal gyrus (Broca)",
+     "evidence": "strong"
+    },
+    {
+     "fa": "قشر پیش‌پیشانی پشتی‌جانبی (dlPFC)",
+     "en": "dorsolateral prefrontal cortex (dlPFC)",
+     "evidence": "strong"
+    },
+    {
+     "fa": "قشر آهیانه‌ای تحتانی چپ",
+     "en": "left inferior parietal cortex",
+     "evidence": "moderate"
+    }
+   ],
+   "evidence_refs": [
+    "owen2005"
+   ]
+  },
+  "cognitive_flexibility": {
+   "fa": "انعطاف‌پذیری شناختی (جابه‌جایی قانون/دیدگاه)",
+   "en": "Cognitive flexibility / set shifting",
+   "family": "executive",
+   "regions": [
+    {
+     "fa": "شبکهٔ کنترل پیشانی–آهیانه‌ای",
+     "en": "frontoparietal control network",
+     "evidence": "strong"
+    },
+    {
+     "fa": "اتصال پیشانی تحتانی (IFJ)",
+     "en": "inferior frontal junction (IFJ)",
+     "evidence": "moderate"
+    },
+    {
+     "fa": "قشر کمربندی قدامی (پایش تعارض)",
+     "en": "anterior cingulate cortex (ACC)",
+     "evidence": "moderate"
+    },
+    {
+     "fa": "هستهٔ دم‌دار و عقده‌های قاعده‌ای",
+     "en": "caudate / basal ganglia",
+     "evidence": "limited"
+    }
+   ],
+   "evidence_refs": [
+    "miyake2000",
+    "diamond2013"
+   ]
+  },
+  "planning": {
+   "fa": "برنامه‌ریزی و حل مسئلهٔ چندمرحله‌ای",
+   "en": "Planning / problem solving",
+   "family": "executive",
+   "regions": [
+    {
+     "fa": "قشر پیش‌پیشانی پشتی‌جانبی (dlPFC)",
+     "en": "dorsolateral prefrontal cortex (dlPFC)",
+     "evidence": "moderate"
+    },
+    {
+     "fa": "هستهٔ دم‌دار و عقده‌های قاعده‌ای",
+     "en": "caudate / basal ganglia",
+     "evidence": "moderate"
+    },
+    {
+     "fa": "شیار داخل آهیانه‌ای و قشر آهیانه‌ای خلفی",
+     "en": "intraparietal sulcus / posterior parietal cortex",
+     "evidence": "limited"
+    }
+   ],
+   "evidence_refs": [
+    "shallice1982",
+    "goel_grafman1995"
+   ]
+  },
+  "sustained_attention": {
+   "fa": "توجه پایدار",
+   "en": "Sustained attention",
+   "family": "attention",
+   "regions": [
+    {
+     "fa": "شبکهٔ توجه پیشانی–آهیانه‌ای راست",
+     "en": "right frontoparietal attention network",
+     "evidence": "strong"
+    },
+    {
+     "fa": "تالاموس و سیستم‌های برانگیختگی ساقهٔ مغز",
+     "en": "thalamus / brainstem arousal systems",
+     "evidence": "moderate"
+    }
+   ],
+   "evidence_refs": [
+    "langner_eickhoff2013"
+   ]
+  },
+  "processing_speed": {
+   "fa": "سرعت پردازش",
+   "en": "Processing speed",
+   "family": "executive",
+   "regions": [
+    {
+     "fa": "یکپارچگی ماده سفید (مسیرهای پیشانی–آهیانه‌ای و جسم پینه‌ای)",
+     "en": "white-matter tract integrity",
+     "evidence": "moderate"
+    },
+    {
+     "fa": "شبکهٔ کنترل پیشانی–آهیانه‌ای",
+     "en": "frontoparietal control network",
+     "evidence": "limited"
+    }
+   ],
+   "evidence_refs": []
+  },
+  "visual_discrimination": {
+   "fa": "تمایز دیداری",
+   "en": "Visual discrimination",
+   "family": "perceptual",
+   "regions": [
+    {
+     "fa": "قشر بینایی اولیه (V1–V4)",
+     "en": "early visual cortex (V1-V4)",
+     "evidence": "strong"
+    },
+    {
+     "fa": "مسیر شکمی بینایی (قشر پس‌سری–گیجگاهی شکمی)",
+     "en": "ventral visual stream",
+     "evidence": "strong"
+    }
+   ],
+   "evidence_refs": []
+  },
+  "visuospatial_reasoning": {
+   "fa": "استدلال دیداری–فضایی",
+   "en": "Visuospatial reasoning",
+   "family": "perceptual",
+   "regions": [
+    {
+     "fa": "شیار داخل آهیانه‌ای و قشر آهیانه‌ای خلفی",
+     "en": "intraparietal sulcus / posterior parietal cortex",
+     "evidence": "strong"
+    },
+    {
+     "fa": "مسیر پشتی بینایی",
+     "en": "dorsal visual stream",
+     "evidence": "strong"
+    }
+   ],
+   "evidence_refs": [
+    "uttal2013",
+    "kohs1920"
+   ]
+  },
+  "number_sense": {
+   "fa": "حس عدد",
+   "en": "Number sense",
+   "family": "numeric",
+   "regions": [
+    {
+     "fa": "شیار داخل آهیانه‌ای دوطرفه (IPS)",
+     "en": "bilateral intraparietal sulcus (IPS)",
+     "evidence": "strong"
+    }
+   ],
+   "evidence_refs": [
+    "dehaene2003"
+   ]
+  },
+  "arithmetic_fluency": {
+   "fa": "روانی در حقایق و محاسبهٔ حسابی",
+   "en": "Arithmetic fact retrieval / fluency",
+   "family": "numeric",
+   "regions": [
+    {
+     "fa": "شیار داخل آهیانه‌ای دوطرفه (IPS)",
+     "en": "bilateral intraparietal sulcus (IPS)",
+     "evidence": "strong"
+    },
+    {
+     "fa": "قشر زاویه‌ای چپ (بازیابی حقایق کلامی)",
+     "en": "left angular gyrus",
+     "evidence": "moderate"
+    }
+   ],
+   "evidence_refs": [
+    "dehaene2003"
+   ]
+  },
+  "phonological_awareness": {
+   "fa": "آگاهی واجی",
+   "en": "Phonological awareness",
+   "family": "language",
+   "regions": [
+    {
+     "fa": "قشر گیجگاهی–آهیانه‌ای چپ",
+     "en": "left temporoparietal cortex",
+     "evidence": "strong"
+    },
+    {
+     "fa": "شکنج پیشانی تحتانی چپ (ناحیهٔ بروکا)",
+     "en": "left inferior frontal gyrus (Broca)",
+     "evidence": "moderate"
+    }
+   ],
+   "evidence_refs": [
+    "richlan2009",
+    "ehri2001"
+   ]
+  },
+  "orthographic_mapping": {
+   "fa": "نگاشت واج–نویسه (املا و شناسایی واژه)",
+   "en": "Orthographic mapping / word recognition",
+   "family": "language",
+   "regions": [
+    {
+     "fa": "قشر پس‌سری–گیجگاهی شکمی چپ (ناحیهٔ شکل‌گیری کلمهٔ بینایی)",
+     "en": "left ventral occipitotemporal cortex (VWFA)",
+     "evidence": "strong"
+    },
+    {
+     "fa": "قشر گیجگاهی–آهیانه‌ای چپ",
+     "en": "left temporoparietal cortex",
+     "evidence": "strong"
+    },
+    {
+     "fa": "شکنج پیشانی تحتانی چپ (ناحیهٔ بروکا)",
+     "en": "left inferior frontal gyrus (Broca)",
+     "evidence": "moderate"
+    }
+   ],
+   "evidence_refs": [
+    "dehaene_cohen2011",
+    "price_devlin2011",
+    "richlan2009"
+   ]
+  },
+  "verbal_fluency": {
+   "fa": "روانی کلامی (حرفی و معنایی)",
+   "en": "Verbal fluency",
+   "family": "language",
+   "regions": [
+    {
+     "fa": "شکنج پیشانی تحتانی چپ (ناحیهٔ بروکا)",
+     "en": "left inferior frontal gyrus (Broca)",
+     "evidence": "strong"
+    },
+    {
+     "fa": "قشر گیجگاهی چپ (روانی معنایی)",
+     "en": "left temporal cortex (semantic)",
+     "evidence": "moderate"
+    }
+   ],
+   "evidence_refs": [
+    "troyer1997"
+   ]
+  },
+  "fine_motor_coordination": {
+   "fa": "هماهنگی حرکتی ظریف (دست‌ورزی و دست‌خط)",
+   "en": "Fine motor coordination",
+   "family": "motor",
+   "regions": [
+    {
+     "fa": "قشر حرکتی و پیش‌حرکتی",
+     "en": "primary motor and premotor cortex",
+     "evidence": "strong"
+    },
+    {
+     "fa": "مخچه",
+     "en": "cerebellum",
+     "evidence": "strong"
+    },
+    {
+     "fa": "هستهٔ دم‌دار و عقده‌های قاعده‌ای",
+     "en": "caudate / basal ganglia",
+     "evidence": "moderate"
+    }
+   ],
+   "evidence_refs": []
+  },
+  "gross_motor_coordination": {
+   "fa": "هماهنگی حرکتی درشت",
+   "en": "Gross motor coordination",
+   "family": "motor",
+   "regions": [
+    {
+     "fa": "قشر حرکتی و پیش‌حرکتی",
+     "en": "primary motor and premotor cortex",
+     "evidence": "strong"
+    },
+    {
+     "fa": "مخچه",
+     "en": "cerebellum",
+     "evidence": "strong"
+    },
+    {
+     "fa": "هستهٔ دم‌دار و عقده‌های قاعده‌ای",
+     "en": "caudate / basal ganglia",
+     "evidence": "moderate"
+    }
+   ],
+   "evidence_refs": []
+  }
+ },
+ "games": [
+  {
+   "id": "jenga",
+   "fa": "جنگا",
+   "en": "Jenga",
+   "names": [
+    "جنگا",
+    "jenga"
+   ],
+   "names_exact_only": [],
+   "category": "construction_board",
+   "players": [
+    1,
+    6
+   ],
+   "age": [
+    5,
+    99
+   ],
+   "minutes": [
+    10,
+    25
+   ],
+   "availability": "common",
+   "materials_fa": "بلوک‌های چوبی جنگا (۵۴ عدد) و ماژیک برای نوشتن روی بلوک‌ها",
+   "skills": {
+    "fine_motor_coordination": 0.8,
+    "planning": 0.6,
+    "response_inhibition": 0.55,
+    "visuospatial_reasoning": 0.55,
+    "sustained_attention": 0.5,
+    "working_memory_visual": 0.3
+   },
+   "skill_evidence": {
+    "fine_motor_coordination": "moderate",
+    "planning": "limited",
+    "response_inhibition": "limited",
+    "visuospatial_reasoning": "limited",
+    "sustained_attention": "limited",
+    "working_memory_visual": "limited"
+   },
+   "evidence": {
+    "construct_engagement": "limited",
+    "training_transfer": "not_studied",
+    "basis_fa": "شواهد مستقیمی برای خود جنگا شناخته نیست؛ نگاشت کارکردها از تحلیل تکلیف است (کنترل ظریف حرکتی، پایش خطر، برنامه‌ریزی). ارزش اصلی آن بستر انگیزشی برای تمرین‌های هدفمند است.",
+    "refs": []
+   },
+   "cautions_fa": [
+    "اگر لرزش یا ضعف حرکتی ظریف دارد، کشیدن بلوک ممکن است ناکامی بسازد؛ از بلوک بزرگ‌تر یا کشیدن با دست کمکی استفاده کنید.",
+    "فروریختن برج برای کودک مضطرب ناخوشایند است؛ پیش از شروع بگویید فروریختن بخشی از بازی است."
+   ],
+   "modifications": [
+    {
+     "id": "jenga_spell",
+     "targets": [
+      "orthographic_mapping",
+      "visual_discrimination"
+     ],
+     "domains": [
+      "spelling"
+     ],
+     "title": "جنگای املایی",
+     "how": "روی هر بلوک یک واژهٔ هم‌آوا بنویسید (مثلاً «صابون» با جای خالی ص/س/ث). پیش از کشیدن بلوک، کودک واژه را بخواند، حرف درست را انتخاب و کامل بنویسد؛ پاسخ درست = اجازهٔ کشیدن بلوک.",
+     "ladder": [
+      "۳ واژه با گزینهٔ تصویری",
+      "بدون تصویر؛ فقط انتخاب حرف درست",
+      "نوشتن کامل واژه روی کاغذ",
+      "املای شنیداری: مربی می‌خواند، کودک می‌نویسد"
+     ],
+     "progress_signal": "درصد املای درست در ۱۰ واژهٔ بدون راهنما، در سه جلسهٔ پیاپی",
+     "active_ingredient": "آموزش صریح املا با بازخورد فوری و تکرار فاصله‌دار",
+     "ingredient_evidence": "strong",
+     "wrapper_evidence": "expert_opinion",
+     "session_minutes": 15,
+     "cautions_fa": [
+      "اگر نوشتن دشوار است، به‌جای نوشتن، حرف را انتخاب یا با حروف مغناطیسی بسازد."
+     ],
+     "refs": [
+      "graham_santangelo2014"
+     ]
+    },
+    {
+     "id": "jenga_chain",
+     "targets": [
+      "working_memory_auditory",
+      "phonological_awareness"
+     ],
+     "domains": [
+      "language",
+      "reading"
+     ],
+     "title": "جنگای زنجیرهٔ واژه",
+     "how": "هر بازیکن پیش از کشیدن بلوک، سه واژهٔ نفر قبلی را به ترتیب تکرار و یک واژهٔ جدید اضافه کند (سطح بعد: چهار واژه).",
+     "ladder": [
+      "۳ واژهٔ تک‌هجایی",
+      "۳ واژهٔ دوهجایی",
+      "۴ واژه",
+      "واژه‌های هم‌قافیه یا با صدای آغازین یکسان"
+     ],
+     "progress_signal": "تعداد واژه‌های درست‌تکرارشده بدون کمک",
+     "active_ingredient": "تکرار توالی شنیداری و بخش‌بندی هجایی",
+     "ingredient_evidence": "limited",
+     "wrapper_evidence": "expert_opinion",
+     "session_minutes": 10,
+     "cautions_fa": [
+      "انتقال دور تمرین حافظهٔ کاری به خواندن/ریاضی قوی ثابت نشده؛ این فعالیت برای تمرین موقعیتی و پایش غیررسمی است."
+     ],
+     "refs": [
+      "melbylervag_hulme2013"
+     ]
+    },
+    {
+     "id": "jenga_number",
+     "targets": [
+      "number_sense",
+      "arithmetic_fluency"
+     ],
+     "domains": [
+      "math"
+     ],
+     "title": "جنگای حساب‌وار",
+     "how": "روی بلوک‌ها مسئلهٔ جمع/تفریق یا جدول ضرب بنویسید؛ کودک پیش از کشیدن بلوک پاسخ را بگوید؛ پاسخ نادرست = یک تلاش دوباره با کمک خط عدد.",
+     "ladder": [
+      "جمع تا ۱۰",
+      "جمع و تفریق تا ۲۰",
+      "جدول ضرب ۲، ۵ و ۱۰",
+      "ضرب‌های ترکیبی"
+     ],
+     "progress_signal": "تعداد حقایق درست‌گفته‌شده در ۳۰ ثانیه، با کاهش استفاده از خط عدد",
+     "active_ingredient": "تمرین بازیابی حقایق حسابی با بازخورد فوری",
+     "ingredient_evidence": "moderate",
+     "wrapper_evidence": "expert_opinion",
+     "session_minutes": 12,
+     "cautions_fa": [],
+     "refs": []
+    }
+   ],
+   "brain_regions": [
+    {
+     "region_fa": "هستهٔ دم‌دار و عقده‌های قاعده‌ای",
+     "region_en": "caudate / basal ganglia",
+     "skills": [
+      "fine_motor_coordination",
+      "planning"
+     ],
+     "evidence": "moderate"
+    },
+    {
+     "region_fa": "مخچه",
+     "region_en": "cerebellum",
+     "skills": [
+      "fine_motor_coordination"
+     ],
+     "evidence": "moderate"
+    },
+    {
+     "region_fa": "قشر حرکتی و پیش‌حرکتی",
+     "region_en": "primary motor and premotor cortex",
+     "skills": [
+      "fine_motor_coordination"
+     ],
+     "evidence": "moderate"
+    },
+    {
+     "region_fa": "قشر کمربندی قدامی (پایش تعارض)",
+     "region_en": "anterior cingulate cortex (ACC)",
+     "skills": [
+      "response_inhibition"
+     ],
+     "evidence": "limited"
+    },
+    {
+     "region_fa": "مسیر پشتی بینایی",
+     "region_en": "dorsal visual stream",
+     "skills": [
+      "visuospatial_reasoning"
+     ],
+     "evidence": "limited"
+    },
+    {
+     "region_fa": "قشر پیش‌پیشانی پشتی‌جانبی (dlPFC)",
+     "region_en": "dorsolateral prefrontal cortex (dlPFC)",
+     "skills": [
+      "planning",
+      "response_inhibition"
+     ],
+     "evidence": "limited"
+    },
+    {
+     "region_fa": "شیار داخل آهیانه‌ای و قشر آهیانه‌ای خلفی",
+     "region_en": "intraparietal sulcus / posterior parietal cortex",
+     "skills": [
+      "planning",
+      "visuospatial_reasoning"
+     ],
+     "evidence": "limited"
+    },
+    {
+     "region_fa": "ناحیهٔ پیش‌حرکتی تکمیلی (pre-SMA)",
+     "region_en": "pre-supplementary motor area (pre-SMA)",
+     "skills": [
+      "response_inhibition"
+     ],
+     "evidence": "limited"
+    },
+    {
+     "region_fa": "شبکهٔ توجه پیشانی–آهیانه‌ای راست",
+     "region_en": "right frontoparietal attention network",
+     "skills": [
+      "sustained_attention"
+     ],
+     "evidence": "limited"
+    },
+    {
+     "region_fa": "شکنج پیشانی تحتانی راست (rIFG)",
+     "region_en": "right inferior frontal gyrus (rIFG)",
+     "skills": [
+      "response_inhibition"
+     ],
+     "evidence": "limited"
+    },
+    {
+     "region_fa": "تالاموس و سیستم‌های برانگیختگی ساقهٔ مغز",
+     "region_en": "thalamus / brainstem arousal systems",
+     "skills": [
+      "sustained_attention"
+     ],
+     "evidence": "limited"
+    }
+   ]
+  },
+  {
+   "id": "dobble",
+   "fa": "دابل",
+   "en": "Dobble (Spot it!)",
+   "names": [
+    "دابل",
+    "dobble",
+    "spot it"
+   ],
+   "names_exact_only": [],
+   "category": "card",
+   "players": [
+    2,
+    8
+   ],
+   "age": [
+    5,
+    99
+   ],
+   "minutes": [
+    5,
+    15
+   ],
+   "availability": "common",
+   "materials_fa": "کارت‌های دابل یا کارت‌های سفارشی روی کاغذ ضخیم",
+   "skills": {
+    "visual_discrimination": 0.95,
+    "processing_speed": 0.9,
+    "sustained_attention": 0.6,
+    "response_inhibition": 0.4,
+    "cognitive_flexibility": 0.3
+   },
+   "skill_evidence": {
+    "visual_discrimination": "limited",
+    "processing_speed": "limited",
+    "sustained_attention": "limited",
+    "response_inhibition": "limited",
+    "cognitive_flexibility": "limited"
+   },
+   "evidence": {
+    "construct_engagement": "limited",
+    "training_transfer": "not_studied",
+    "basis_fa": "بازی بر جست‌وجوی دیداری سریع بنا شده؛ شواهد مستقیم برای دابل نیست و نگاشت از تحلیل تکلیف و پژوهش‌های جست‌وجوی دیداری است.",
+    "refs": []
+   },
+   "cautions_fa": [
+    "رقابت سرعتی ممکن است برای کودک کند یا مضطرب ناخوشایند باشد؛ ابتدا همکارانه و بدون برنده بازی کنید.",
+    "اندازهٔ حروف روی کارت‌های سفارشی را دست‌کم ۲ سانتی‌متر بگیرید."
+   ],
+   "modifications": [
+    {
+     "id": "dobble_letters",
+     "targets": [
+      "visual_discrimination",
+      "orthographic_mapping"
+     ],
+     "domains": [
+      "reading",
+      "spelling"
+     ],
+     "title": "دابل حرفی",
+     "how": "کارت‌هایی بسازید که به‌جای تصویر، حروف هم‌شکل (ج چ ح خ یا ب پ ت ث) دارند؛ کودک حرف مشترک را پیدا کند و نام و صدای آن را بگوید.",
+     "ladder": [
+      "۷ کارت، ۳ حرف روی هر کارت (هر دو کارت دقیقاً یک حرف مشترک دارند)",
+      "۱۳ کارت، ۴ حرف",
+      "۲۱ کارت، ۵ حرف",
+      "افزودن حروف هم‌شکل‌تر (ج چ ح خ)"
+     ],
+     "progress_signal": "زمان یافتن حرف مشترک و درصد نام‌گذاری درست حرف و صدا",
+     "active_ingredient": "نام‌گذاری سریع و تمایز نویسه‌ها (دانش حرف)",
+     "ingredient_evidence": "moderate",
+     "wrapper_evidence": "expert_opinion",
+     "session_minutes": 10,
+     "cautions_fa": [
+      "برای کودک با نقص بینایی، اندازهٔ حروف را بزرگ کنید."
+     ],
+     "refs": []
+    },
+    {
+     "id": "dobble_gonogo",
+     "targets": [
+      "response_inhibition",
+      "sustained_attention"
+     ],
+     "domains": [
+      "attention"
+     ],
+     "title": "دابل برو/نرو",
+     "how": "فقط وقتی حرف مشترک «ص» (حرف هدف) بود کارت را بردارد؛ برای سایر حروف دست نگه دارد.",
+     "ladder": [
+      "یک حرف هدف",
+      "دو حرف هدف",
+      "هدف هر ۳ دست عوض شود"
+     ],
+     "progress_signal": "تعداد برداشتن اشتباه (false alarm) در ۱۰ دست",
+     "active_ingredient": "تکلیف برو/نرو (تمرین بازداری)",
+     "ingredient_evidence": "limited",
+     "wrapper_evidence": "expert_opinion",
+     "session_minutes": 8,
+     "cautions_fa": [],
+     "refs": []
+    },
+    {
+     "id": "dobble_phon",
+     "targets": [
+      "phonological_awareness",
+      "orthographic_mapping"
+     ],
+     "domains": [
+      "reading",
+      "spelling"
+     ],
+     "title": "دابل هم‌آوا",
+     "how": "با کارت‌های تصویری عادی، پس از یافتن تصویر مشترک، کودک نام آن را بگوید، صدای آغازین را جدا کند و حرف یا حروف ممکن آن را بگوید (سیب ← /s/ ← س).",
+     "ladder": [
+      "صدای آغازین",
+      "صدای پایانی",
+      "همهٔ واج‌ها (سه‌واجی)"
+     ],
+     "progress_signal": "درصد جداسازی درست صدای آغازین/پایانی در ۱۰ تصویر",
+     "active_ingredient": "آموزش آگاهی واجی و رابطهٔ صدا–حرف",
+     "ingredient_evidence": "strong",
+     "wrapper_evidence": "expert_opinion",
+     "session_minutes": 10,
+     "cautions_fa": [],
+     "refs": [
+      "ehri2001"
+     ]
+    }
+   ],
+   "brain_regions": [
+    {
+     "region_fa": "قشر بینایی اولیه (V1–V4)",
+     "region_en": "early visual cortex (V1-V4)",
+     "skills": [
+      "visual_discrimination"
+     ],
+     "evidence": "limited"
+    },
+    {
+     "region_fa": "شبکهٔ کنترل پیشانی–آهیانه‌ای",
+     "region_en": "frontoparietal control network",
+     "skills": [
+      "processing_speed"
+     ],
+     "evidence": "limited"
+    },
+    {
+     "region_fa": "شبکهٔ توجه پیشانی–آهیانه‌ای راست",
+     "region_en": "right frontoparietal attention network",
+     "skills": [
+      "sustained_attention"
+     ],
+     "evidence": "limited"
+    },
+    {
+     "region_fa": "تالاموس و سیستم‌های برانگیختگی ساقهٔ مغز",
+     "region_en": "thalamus / brainstem arousal systems",
+     "skills": [
+      "sustained_attention"
+     ],
+     "evidence": "limited"
+    },
+    {
+     "region_fa": "مسیر شکمی بینایی (قشر پس‌سری–گیجگاهی شکمی)",
+     "region_en": "ventral visual stream",
+     "skills": [
+      "visual_discrimination"
+     ],
+     "evidence": "limited"
+    },
+    {
+     "region_fa": "یکپارچگی ماده سفید (مسیرهای پیشانی–آهیانه‌ای و جسم پینه‌ای)",
+     "region_en": "white-matter tract integrity",
+     "skills": [
+      "processing_speed"
+     ],
+     "evidence": "limited"
+    }
+   ]
+  },
+  {
+   "id": "tangram",
+   "fa": "تانگرام",
+   "en": "Tangram",
+   "names": [
+    "تانگرام",
+    "tangram"
+   ],
+   "names_exact_only": [],
+   "category": "puzzle",
+   "players": [
+    1,
+    2
+   ],
+   "age": [
+    5,
+    99
+   ],
+   "minutes": [
+    10,
+    25
+   ],
+   "availability": "common",
+   "materials_fa": "ست ۷ قطعه‌ای تانگرام و کارت الگو",
+   "skills": {
+    "visuospatial_reasoning": 0.95,
+    "planning": 0.65,
+    "cognitive_flexibility": 0.55,
+    "working_memory_visual": 0.5,
+    "sustained_attention": 0.4
+   },
+   "skill_evidence": {
+    "visuospatial_reasoning": "moderate",
+    "planning": "limited",
+    "cognitive_flexibility": "limited",
+    "working_memory_visual": "limited",
+    "sustained_attention": "limited"
+   },
+   "evidence": {
+    "construct_engagement": "moderate",
+    "training_transfer": "moderate",
+    "basis_fa": "ساخت الگو با قطعات از تکلیف‌های کلاسیک ساخت دیداری–فضایی است؛ آموزش مهارت‌های فضایی در فراتحلیل‌ها قابل پرورش گزارش شده، اما انتقال دور به ریاضی کمتر روشن است.",
+    "refs": [
+     "uttal2013"
+    ]
+   },
+   "cautions_fa": [
+    "کودک با ضعف دیداری–فضایی شدید ممکن است ناکام شود؛ با الگوی هم‌اندازه و رنگی شروع کنید."
+   ],
+   "modifications": [
+    {
+     "id": "tangram_audio",
+     "targets": [
+      "working_memory_auditory",
+      "visuospatial_reasoning"
+     ],
+     "domains": [
+      "language",
+      "attention"
+     ],
+     "title": "تانگرام شنیداری",
+     "how": "الگو را بدون نمایش تصویر فقط با دستور کلامی توصیف کنید («مثلث بزرگ را بچرخان و کنار مربع بگذار»).",
+     "ladder": [
+      "۲ دستور",
+      "۳ دستور",
+      "۴ دستور",
+      "جابه‌جایی نقش: کودک دستور می‌دهد"
+     ],
+     "progress_signal": "تعداد دستورهای پیاپی که بدون تکرار اجرا می‌شود",
+     "active_ingredient": "درک و اجرای دستور کلامی چندمرحله‌ای",
+     "ingredient_evidence": "limited",
+     "wrapper_evidence": "expert_opinion",
+     "session_minutes": 10,
+     "cautions_fa": [],
+     "refs": []
+    },
+    {
+     "id": "tangram_memory",
+     "targets": [
+      "working_memory_visual",
+      "planning"
+     ],
+     "domains": [
+      "attention"
+     ],
+     "title": "تانگرام حافظه‌ای",
+     "how": "۱۰ ثانیه الگو را ببیند، سپس مخفی شود و کودک از حافظه بازسازی کند؛ زمان نمایش را به‌تدریج کم کنید.",
+     "ladder": [
+      "۱۰ ثانیه",
+      "۷ ثانیه",
+      "۵ ثانیه",
+      "فقط یک نگاه"
+     ],
+     "progress_signal": "دقت بازسازی در سه الگوی پیاپی",
+     "active_ingredient": "یادآوری دیداری با کاهش تدریجی زمان نمایش",
+     "ingredient_evidence": "limited",
+     "wrapper_evidence": "expert_opinion",
+     "session_minutes": 10,
+     "cautions_fa": [],
+     "refs": []
+    },
+    {
+     "id": "tangram_fractions",
+     "targets": [
+      "number_sense",
+      "visuospatial_reasoning"
+     ],
+     "domains": [
+      "math"
+     ],
+     "title": "تانگرام کسری",
+     "how": "اگر مربع کامل = ۱، هر مثلث بزرگ = ¼، مثلث متوسط = ⅛، مربع کوچک = ⅛، متوازی‌الاضلاع = ⅛ و هر مثلث کوچک = ۱⁄۱۶؛ کودک قطعات را روی هم بپوشاند و کسر را بگوید یا بنویسد.",
+     "ladder": [
+      "معادل‌یابی با پوشاندن",
+      "نوشتن کسر هر قطعه",
+      "جمع کسرهای دو یا سه قطعه",
+      "ساخت شکل با مساحت معیّن"
+     ],
+     "progress_signal": "درست نوشتن کسر قطعات و جمع دوتایی‌ها بدون کمک",
+     "active_ingredient": "آموزش کسر با نمایش عینی ← تصویری ← نمادین",
+     "ingredient_evidence": "moderate",
+     "wrapper_evidence": "expert_opinion",
+     "session_minutes": 15,
+     "cautions_fa": [],
+     "refs": []
+    }
+   ],
+   "brain_regions": [
+    {
+     "region_fa": "مسیر پشتی بینایی",
+     "region_en": "dorsal visual stream",
+     "skills": [
+      "visuospatial_reasoning"
+     ],
+     "evidence": "moderate"
+    },
+    {
+     "region_fa": "شیار داخل آهیانه‌ای و قشر آهیانه‌ای خلفی",
+     "region_en": "intraparietal sulcus / posterior parietal cortex",
+     "skills": [
+      "visuospatial_reasoning",
+      "planning",
+      "working_memory_visual"
+     ],
+     "evidence": "moderate"
+    },
+    {
+     "region_fa": "قشر کمربندی قدامی (پایش تعارض)",
+     "region_en": "anterior cingulate cortex (ACC)",
+     "skills": [
+      "cognitive_flexibility"
+     ],
+     "evidence": "limited"
+    },
+    {
+     "region_fa": "هستهٔ دم‌دار و عقده‌های قاعده‌ای",
+     "region_en": "caudate / basal ganglia",
+     "skills": [
+      "planning",
+      "cognitive_flexibility"
+     ],
+     "evidence": "limited"
+    },
+    {
+     "region_fa": "قشر پیش‌پیشانی پشتی‌جانبی (dlPFC)",
+     "region_en": "dorsolateral prefrontal cortex (dlPFC)",
+     "skills": [
+      "planning",
+      "working_memory_visual"
+     ],
+     "evidence": "limited"
+    },
+    {
+     "region_fa": "شبکهٔ کنترل پیشانی–آهیانه‌ای",
+     "region_en": "frontoparietal control network",
+     "skills": [
+      "cognitive_flexibility"
+     ],
+     "evidence": "limited"
+    },
+    {
+     "region_fa": "اتصال پیشانی تحتانی (IFJ)",
+     "region_en": "inferior frontal junction (IFJ)",
+     "skills": [
+      "cognitive_flexibility"
+     ],
+     "evidence": "limited"
+    }
+   ]
+  },
+  {
+   "id": "stroop",
+   "fa": "استروپ",
+   "en": "Stroop task",
+   "names": [
+    "استروپ",
+    "استروب",
+    "stroop"
+   ],
+   "names_exact_only": [],
+   "category": "task",
+   "players": [
+    1,
+    2
+   ],
+   "age": [
+    6,
+    99
+   ],
+   "minutes": [
+    3,
+    10
+   ],
+   "availability": "moderate",
+   "materials_fa": "کارت‌های دست‌ساز: نام رنگ‌ها با جوهر ناهمخوان؛ زمان‌سنج",
+   "skills": {
+    "response_inhibition": 0.95,
+    "processing_speed": 0.6,
+    "sustained_attention": 0.55,
+    "cognitive_flexibility": 0.4
+   },
+   "skill_evidence": {
+    "response_inhibition": "strong",
+    "processing_speed": "strong",
+    "sustained_attention": "moderate",
+    "cognitive_flexibility": "moderate"
+   },
+   "evidence": {
+    "construct_engagement": "strong",
+    "training_transfer": "limited",
+    "basis_fa": "استروپ پارادایم کلاسیک سنجش کنترل تداخل است؛ اما اینکه تمرین با آن به زندگی واقعی یا یادگیری منتقل شود شواهد قوی ندارد (انتقال دور آموزش شناختی ضعیف است).",
+    "refs": [
+     "stroop1935",
+     "macleod1991",
+     "miyake2000",
+     "simons2016"
+    ]
+   },
+   "cautions_fa": [
+    "در اصل تکلیف سنجش است؛ تمرین مکرر با همان کارت‌ها اثر تمرین می‌سازد و اگر ارزیابی رسمی قرار است انجام شود باید جدا نگه داشته شود.",
+    "نسخهٔ رنگی برای کودک کوررنگ مناسب نیست؛ از نسخهٔ فضایی استفاده کنید.",
+    "اگر خواندن کودک روان نیست، کندی استروپ مستقیماً قابل تفسیر نیست (خواندن و بازداری درهم‌اند)."
+   ],
+   "modifications": [
+    {
+     "id": "stroop_speed",
+     "targets": [
+      "response_inhibition",
+      "processing_speed"
+     ],
+     "domains": [
+      "attention"
+     ],
+     "title": "استروپ رنگ–واژه با سرعت تدریجی",
+     "how": "نام رنگ‌ها را با جوهر ناهمخوان بنویسید؛ کودک رنگ جوهر را بگوید نه واژه را. ابتدا ۸ آیتم آهسته، سپس با زمان‌سنج و افزایش تدریجی سرعت.",
+     "ladder": [
+      "۸ آیتم بدون زمان",
+      "۱۶ آیتم",
+      "با زمان‌سنج",
+      "ترکیب با قانون‌عوض‌کن"
+     ],
+     "progress_signal": "کاهش خطا و زمان در یک کارت ۲۰ آیتمی",
+     "active_ingredient": "تمرین کنترل تداخل",
+     "ingredient_evidence": "limited",
+     "wrapper_evidence": "expert_opinion",
+     "session_minutes": 8,
+     "cautions_fa": [
+      "ابتدا بدون زمان‌سنج؛ فشار زمان می‌تواند اضطراب بسازد."
+     ],
+     "refs": []
+    },
+    {
+     "id": "stroop_switch",
+     "targets": [
+      "cognitive_flexibility"
+     ],
+     "domains": [
+      "attention"
+     ],
+     "title": "استروپ قانون‌عوض‌کن",
+     "how": "هر ۵ آیتم قانون عوض شود (خواندن واژه ↔ نام بردن رنگ جوهر) و کودک پیش از هر بخش قانون را بلند بگوید.",
+     "ladder": [
+      "عوض‌کردن هر ۸ آیتم",
+      "هر ۵ آیتم",
+      "هر ۳ آیتم",
+      "نشانهٔ تصویری به‌جای اعلام کلامی"
+     ],
+     "progress_signal": "تعداد خطاهای ناشی از قانون قبلی در لحظهٔ تعویض",
+     "active_ingredient": "تمرین جابه‌جایی قانون (set shifting)",
+     "ingredient_evidence": "limited",
+     "wrapper_evidence": "expert_opinion",
+     "session_minutes": 8,
+     "cautions_fa": [],
+     "refs": []
+    },
+    {
+     "id": "stroop_spatial",
+     "targets": [
+      "response_inhibition"
+     ],
+     "domains": [
+      "attention"
+     ],
+     "title": "استروپ فضایی (بدون خواندن)",
+     "how": "نشانهٔ جهت را در سمتی از صفحه نشان دهید که با جهت آن همخوان یا ناهمخوان است؛ کودک جهت را بگوید و جای نمایش را نادیده بگیرد.",
+     "ladder": [
+      "همخوان فقط",
+      "ترکیب همخوان و ناهمخوان",
+      "با زمان‌سنج"
+     ],
+     "progress_signal": "تفاوت زمان و خطا بین آیتم‌های همخوان و ناهمخوان",
+     "active_ingredient": "تمرین کنترل تداخل مستقل از خواندن",
+     "ingredient_evidence": "limited",
+     "wrapper_evidence": "expert_opinion",
+     "session_minutes": 6,
+     "cautions_fa": [
+      "مناسب کودک غیرخواننده یا رنگ‌نابینا؛ نتیجهٔ آن با استروپ واژه‌ای قابل مقایسهٔ مستقیم نیست."
+     ],
+     "refs": []
+    }
+   ],
+   "brain_regions": [
+    {
+     "region_fa": "قشر کمربندی قدامی (پایش تعارض)",
+     "region_en": "anterior cingulate cortex (ACC)",
+     "skills": [
+      "response_inhibition"
+     ],
+     "evidence": "strong"
+    },
+    {
+     "region_fa": "شکنج پیشانی تحتانی راست (rIFG)",
+     "region_en": "right inferior frontal gyrus (rIFG)",
+     "skills": [
+      "response_inhibition"
+     ],
+     "evidence": "strong"
+    },
+    {
+     "region_fa": "قشر پیش‌پیشانی پشتی‌جانبی (dlPFC)",
+     "region_en": "dorsolateral prefrontal cortex (dlPFC)",
+     "skills": [
+      "response_inhibition"
+     ],
+     "evidence": "moderate"
+    },
+    {
+     "region_fa": "ناحیهٔ پیش‌حرکتی تکمیلی (pre-SMA)",
+     "region_en": "pre-supplementary motor area (pre-SMA)",
+     "skills": [
+      "response_inhibition"
+     ],
+     "evidence": "moderate"
+    },
+    {
+     "region_fa": "شبکهٔ توجه پیشانی–آهیانه‌ای راست",
+     "region_en": "right frontoparietal attention network",
+     "skills": [
+      "sustained_attention"
+     ],
+     "evidence": "moderate"
+    },
+    {
+     "region_fa": "تالاموس و سیستم‌های برانگیختگی ساقهٔ مغز",
+     "region_en": "thalamus / brainstem arousal systems",
+     "skills": [
+      "sustained_attention"
+     ],
+     "evidence": "moderate"
+    },
+    {
+     "region_fa": "یکپارچگی ماده سفید (مسیرهای پیشانی–آهیانه‌ای و جسم پینه‌ای)",
+     "region_en": "white-matter tract integrity",
+     "skills": [
+      "processing_speed"
+     ],
+     "evidence": "moderate"
+    },
+    {
+     "region_fa": "شبکهٔ کنترل پیشانی–آهیانه‌ای",
+     "region_en": "frontoparietal control network",
+     "skills": [
+      "processing_speed"
+     ],
+     "evidence": "limited"
+    }
+   ]
+  },
+  {
+   "id": "hanoi",
+   "fa": "برج هانوی",
+   "en": "Tower of Hanoi",
+   "names": [
+    "برج هانوی",
+    "هانوی",
+    "hanoi",
+    "tower of hanoi"
+   ],
+   "names_exact_only": [],
+   "category": "puzzle",
+   "players": [
+    1,
+    2
+   ],
+   "age": [
+    5,
+    99
+   ],
+   "minutes": [
+    5,
+    20
+   ],
+   "availability": "common",
+   "materials_fa": "۳ میله و ۳ تا ۵ دیسک چوبی یا مقوایی",
+   "skills": {
+    "planning": 0.95,
+    "working_memory_visual": 0.6,
+    "response_inhibition": 0.5,
+    "sustained_attention": 0.4,
+    "cognitive_flexibility": 0.3
+   },
+   "skill_evidence": {
+    "planning": "moderate",
+    "working_memory_visual": "limited",
+    "response_inhibition": "limited",
+    "sustained_attention": "limited",
+    "cognitive_flexibility": "limited"
+   },
+   "evidence": {
+    "construct_engagement": "moderate",
+    "training_transfer": "limited",
+    "basis_fa": "تکلیف‌های برج از ابزارهای کلاسیک سنجش برنامه‌ریزی‌اند؛ برج هانوی به‌ویژه شامل حرکاتی است که ظاهراً از هدف دور می‌شوند و بازداری راهبرد حریصانه را می‌خواهد. شواهد اثر تمرینی ضعیف است.",
+    "refs": [
+     "shallice1982",
+     "goel_grafman1995"
+    ]
+   },
+   "cautions_fa": [
+    "حرکات خلاف‌شهود بخشی از مسئله‌اند؛ ناکامی طبیعی است و باید عادی‌سازی شود.",
+    "با ۲ دیسک شروع کنید؛ ۴ دیسک (حداقل ۱۵ حرکت) برای کودکان کم‌سن زیاد است."
+   ],
+   "modifications": [
+    {
+     "id": "hanoi_selftalk",
+     "targets": [
+      "planning",
+      "working_memory_auditory"
+     ],
+     "domains": [
+      "attention",
+      "math"
+     ],
+     "title": "هانوی با خودگویی",
+     "how": "پیش از هر حرکت، کودک هدف فرعی را بلند بگوید («اول دیسک کوچک را به میلهٔ وسط می‌برم تا…»)؛ مربی فقط با پرسش هدایت می‌کند.",
+     "ladder": [
+      "۲ دیسک",
+      "۳ دیسک",
+      "۴ دیسک با برنامهٔ کلامی پیش از شروع"
+     ],
+     "progress_signal": "تعداد حرکت‌های اضافه نسبت به حداقل (۳، ۷، ۱۵)",
+     "active_ingredient": "آموزش خودتنظیمی با خودگویی (self-instruction)",
+     "ingredient_evidence": "moderate",
+     "wrapper_evidence": "expert_opinion",
+     "session_minutes": 12,
+     "cautions_fa": [],
+     "refs": []
+    },
+    {
+     "id": "hanoi_pattern",
+     "targets": [
+      "number_sense",
+      "planning"
+     ],
+     "domains": [
+      "math"
+     ],
+     "title": "هانوی الگویاب",
+     "how": "کمترین تعداد حرکت را برای ۱، ۲، ۳ و ۴ دیسک ثبت کنید (۱، ۳، ۷، ۱۵)؛ کودک الگو را کشف و برای ۵ دیسک پیش‌بینی کند و رابطهٔ «دو برابر به‌علاوهٔ یک» را بیان کند.",
+     "ladder": [
+      "ثبت اعداد",
+      "کشف الگو",
+      "پیش‌بینی ۵ دیسک",
+      "بیان رابطه با زبان خودش"
+     ],
+     "progress_signal": "پیش‌بینی درست تعداد حرکت برای یک تعداد دیسک جدید",
+     "active_ingredient": "الگویابی عددی و استدلال بازگشتی ساده",
+     "ingredient_evidence": "limited",
+     "wrapper_evidence": "expert_opinion",
+     "session_minutes": 15,
+     "cautions_fa": [],
+     "refs": []
+    },
+    {
+     "id": "hanoi_retell",
+     "targets": [
+      "planning",
+      "verbal_fluency"
+     ],
+     "domains": [
+      "writing",
+      "language"
+     ],
+     "title": "هانوی روایی",
+     "how": "پس از حل، کودک مراحل را با کلمات ترتیبی (اول، سپس، بعد، در پایان) روایت یا بنویسد؛ همین قالب را برای نوشتن یک دستورالعمل کوتاه به کار ببرید.",
+     "ladder": [
+      "روایت شفاهی",
+      "روایت نوشتاری با کلمات ترتیبی",
+      "نوشتن دستورالعمل برای بازی دیگر"
+     ],
+     "progress_signal": "تعداد کلمات ترتیبی درست در متن و ترتیب منطقی مراحل",
+     "active_ingredient": "آموزش صریح راهبرد برنامه‌ریزی و توالی در نوشتار",
+     "ingredient_evidence": "moderate",
+     "wrapper_evidence": "expert_opinion",
+     "session_minutes": 15,
+     "cautions_fa": [],
+     "refs": []
+    }
+   ],
+   "brain_regions": [
+    {
+     "region_fa": "هستهٔ دم‌دار و عقده‌های قاعده‌ای",
+     "region_en": "caudate / basal ganglia",
+     "skills": [
+      "planning"
+     ],
+     "evidence": "moderate"
+    },
+    {
+     "region_fa": "قشر پیش‌پیشانی پشتی‌جانبی (dlPFC)",
+     "region_en": "dorsolateral prefrontal cortex (dlPFC)",
+     "skills": [
+      "planning",
+      "working_memory_visual",
+      "response_inhibition"
+     ],
+     "evidence": "moderate"
+    },
+    {
+     "region_fa": "قشر کمربندی قدامی (پایش تعارض)",
+     "region_en": "anterior cingulate cortex (ACC)",
+     "skills": [
+      "response_inhibition"
+     ],
+     "evidence": "limited"
+    },
+    {
+     "region_fa": "شیار داخل آهیانه‌ای و قشر آهیانه‌ای خلفی",
+     "region_en": "intraparietal sulcus / posterior parietal cortex",
+     "skills": [
+      "planning",
+      "working_memory_visual"
+     ],
+     "evidence": "limited"
+    },
+    {
+     "region_fa": "ناحیهٔ پیش‌حرکتی تکمیلی (pre-SMA)",
+     "region_en": "pre-supplementary motor area (pre-SMA)",
+     "skills": [
+      "response_inhibition"
+     ],
+     "evidence": "limited"
+    },
+    {
+     "region_fa": "شکنج پیشانی تحتانی راست (rIFG)",
+     "region_en": "right inferior frontal gyrus (rIFG)",
+     "skills": [
+      "response_inhibition"
+     ],
+     "evidence": "limited"
+    }
+   ]
+  },
+  {
+   "id": "kohs_blocks",
+   "fa": "مکعب‌های کوه (طراحی با مکعب‌ها)",
+   "en": "Kohs blocks / block design",
+   "names": [
+    "مکعب‌های کوه",
+    "مکعب کوه",
+    "مکعب‌های کوهس",
+    "مکعب کوهس",
+    "طراحی با مکعب",
+    "kohs",
+    "kohs blocks",
+    "block design"
+   ],
+   "names_exact_only": [],
+   "category": "puzzle",
+   "players": [
+    1,
+    2
+   ],
+   "age": [
+    5,
+    99
+   ],
+   "minutes": [
+    5,
+    15
+   ],
+   "availability": "clinical_set",
+   "materials_fa": "۴ تا ۹ مکعب دورنگ (وجه‌های قرمز، سفید و قطری قرمز/سفید) و الگوهای دست‌ساز",
+   "skills": {
+    "visuospatial_reasoning": 0.95,
+    "planning": 0.5,
+    "working_memory_visual": 0.5,
+    "processing_speed": 0.5,
+    "fine_motor_coordination": 0.5,
+    "sustained_attention": 0.4
+   },
+   "skill_evidence": {
+    "visuospatial_reasoning": "strong",
+    "planning": "moderate",
+    "working_memory_visual": "moderate",
+    "processing_speed": "moderate",
+    "fine_motor_coordination": "moderate",
+    "sustained_attention": "limited"
+   },
+   "evidence": {
+    "construct_engagement": "strong",
+    "training_transfer": "not_studied",
+    "basis_fa": "طراحی با مکعب از قدیمی‌ترین و پرکاربردترین تکلیف‌های سنجش استدلال دیداری–فضایی است؛ برای کاربرد آموزشی، اثربخشی تمرینی مستقل شناخته نیست.",
+    "refs": [
+     "kohs1920",
+     "uttal2013"
+    ]
+   },
+   "cautions_fa": [
+    "از آیتم‌ها و الگوهای آزمون‌های استاندارد (مثل خردآزمون طراحی با مکعب وکسلر) استفاده نکنید: حق‌چاپ دارند و تمرین با آن‌ها نتیجهٔ ارزیابی رسمی را مخدوش می‌کند؛ الگوهای خودتان را بسازید.",
+    "ضعف شدید حرکتی ظریف می‌تواند به‌جای ضعف فضایی، دشواری جابه‌جایی مکعب را نشان دهد."
+   ],
+   "modifications": [
+    {
+     "id": "kohs_blocks_verbal",
+     "targets": [
+      "visuospatial_reasoning",
+      "planning"
+     ],
+     "domains": [
+      "math",
+      "attention"
+     ],
+     "title": "مکعب‌ها با راهبرد کلامی",
+     "how": "الگوی دورنگ را به ۴ ربع تقسیم کنید و کودک هر ربع را با زبان خودش توصیف کند («مثلث قرمز بالا چپ») و بعد بسازد.",
+     "ladder": [
+      "الگوی ۴ مکعبی با خطوط تقسیم",
+      "الگوی ۴ مکعبی بدون خطوط",
+      "الگوی ۹ مکعبی با خطوط",
+      "۹ مکعبی بدون خطوط"
+     ],
+     "progress_signal": "تعداد الگوهای درست‌ساخته‌شده بدون راهنما در ۲ دقیقه",
+     "active_ingredient": "آموزش راهبرد تجزیه و برچسب‌گذاری کلامی",
+     "ingredient_evidence": "limited",
+     "wrapper_evidence": "expert_opinion",
+     "session_minutes": 10,
+     "cautions_fa": [],
+     "refs": []
+    },
+    {
+     "id": "kohs_blocks_draw",
+     "targets": [
+      "visual_discrimination",
+      "fine_motor_coordination"
+     ],
+     "domains": [
+      "handwriting"
+     ],
+     "title": "از مکعب به کاغذ",
+     "how": "کودک الگوی ساخته‌شده را روی کاغذ شطرنجی بکشد و رنگ کند؛ سپس از حافظه ترسیم کند.",
+     "ladder": [
+      "کپی با الگوی روبه‌رو",
+      "کپی با الگوی کنار",
+      "ترسیم از حافظهٔ ۱۰ ثانیه‌ای"
+     ],
+     "progress_signal": "دقت ترسیم و تعداد خانه‌های درست",
+     "active_ingredient": "تمرین ادغام دیداری–حرکتی و کپی‌کردن شکل",
+     "ingredient_evidence": "limited",
+     "wrapper_evidence": "expert_opinion",
+     "session_minutes": 10,
+     "cautions_fa": [],
+     "refs": []
+    }
+   ],
+   "brain_regions": [
+    {
+     "region_fa": "مسیر پشتی بینایی",
+     "region_en": "dorsal visual stream",
+     "skills": [
+      "visuospatial_reasoning"
+     ],
+     "evidence": "strong"
+    },
+    {
+     "region_fa": "شیار داخل آهیانه‌ای و قشر آهیانه‌ای خلفی",
+     "region_en": "intraparietal sulcus / posterior parietal cortex",
+     "skills": [
+      "visuospatial_reasoning",
+      "planning",
+      "working_memory_visual"
+     ],
+     "evidence": "strong"
+    },
+    {
+     "region_fa": "هستهٔ دم‌دار و عقده‌های قاعده‌ای",
+     "region_en": "caudate / basal ganglia",
+     "skills": [
+      "planning",
+      "fine_motor_coordination"
+     ],
+     "evidence": "moderate"
+    },
+    {
+     "region_fa": "مخچه",
+     "region_en": "cerebellum",
+     "skills": [
+      "fine_motor_coordination"
+     ],
+     "evidence": "moderate"
+    },
+    {
+     "region_fa": "قشر پیش‌پیشانی پشتی‌جانبی (dlPFC)",
+     "region_en": "dorsolateral prefrontal cortex (dlPFC)",
+     "skills": [
+      "planning",
+      "working_memory_visual"
+     ],
+     "evidence": "moderate"
+    },
+    {
+     "region_fa": "قشر حرکتی و پیش‌حرکتی",
+     "region_en": "primary motor and premotor cortex",
+     "skills": [
+      "fine_motor_coordination"
+     ],
+     "evidence": "moderate"
+    },
+    {
+     "region_fa": "یکپارچگی ماده سفید (مسیرهای پیشانی–آهیانه‌ای و جسم پینه‌ای)",
+     "region_en": "white-matter tract integrity",
+     "skills": [
+      "processing_speed"
+     ],
+     "evidence": "moderate"
+    },
+    {
+     "region_fa": "شبکهٔ کنترل پیشانی–آهیانه‌ای",
+     "region_en": "frontoparietal control network",
+     "skills": [
+      "processing_speed"
+     ],
+     "evidence": "limited"
+    }
+   ]
+  },
+  {
+   "id": "memory_cards",
+   "fa": "کارت‌های حافظه (جفت‌یابی)",
+   "en": "Memory / Concentration",
+   "names": [
+    "کارت حافظه",
+    "بازی حافظه",
+    "جفت‌یابی",
+    "جفت یابی",
+    "memory game"
+   ],
+   "names_exact_only": [],
+   "category": "card",
+   "players": [
+    1,
+    4
+   ],
+   "age": [
+    3,
+    99
+   ],
+   "minutes": [
+    5,
+    15
+   ],
+   "availability": "common",
+   "materials_fa": "کارت‌های جفت (تصویر، واژه یا عدد)",
+   "skills": {
+    "working_memory_visual": 0.9,
+    "visual_discrimination": 0.5,
+    "sustained_attention": 0.5
+   },
+   "skill_evidence": {
+    "working_memory_visual": "moderate",
+    "visual_discrimination": "limited",
+    "sustained_attention": "limited"
+   },
+   "evidence": {
+    "construct_engagement": "moderate",
+    "training_transfer": "limited",
+    "basis_fa": "یادآوری جای کارت‌ها حافظهٔ دیداری–فضایی را درگیر می‌کند؛ مرورها نشان می‌دهند تمرین حافظهٔ کاری انتقال دور قوی ندارد.",
+    "refs": [
+     "melbylervag_hulme2013",
+     "simons2016"
+    ]
+   },
+   "cautions_fa": [
+    "افزایش تعداد جفت‌ها بار حافظه را بالا می‌برد؛ ناکامی را با کاهش جفت‌ها مدیریت کنید."
+   ],
+   "modifications": [
+    {
+     "id": "memory_cards_spell",
+     "targets": [
+      "orthographic_mapping",
+      "visual_discrimination"
+     ],
+     "domains": [
+      "spelling"
+     ],
+     "title": "جفت‌یابی املایی",
+     "how": "هر جفت = تصویر + املای درست واژه (صابون)؛ کودک املا را بخواند و تصویر را پیدا کند. واژه‌های هم‌آوا را در یک دست قرار دهید.",
+     "ladder": [
+      "۴ جفت با تصویر",
+      "۶ جفت",
+      "جفت: املای درست + املای نادرست (حذف نادرست)",
+      "املا از حافظه"
+     ],
+     "progress_signal": "درصد جفت‌های درست در دست‌های شش‌جفتی",
+     "active_ingredient": "بازیابی املای صحیح با پیوند تصویر–واژه",
+     "ingredient_evidence": "moderate",
+     "wrapper_evidence": "expert_opinion",
+     "session_minutes": 10,
+     "cautions_fa": [],
+     "refs": []
+    },
+    {
+     "id": "memory_cards_number",
+     "targets": [
+      "number_sense",
+      "arithmetic_fluency"
+     ],
+     "domains": [
+      "math"
+     ],
+     "title": "جفت‌یابی عددی",
+     "how": "جفت‌ها: عدد نوشتاری با تعداد نقطه‌ها، سپس عدد با جمع معادل (۷ با ۳+۴).",
+     "ladder": [
+      "عدد و نقطه",
+      "عدد و حروف",
+      "عدد و جمع معادل"
+     ],
+     "progress_signal": "تعداد جفت‌های معادل بدون شمارش مجدد",
+     "active_ingredient": "پیوند نمایش‌های متعدد عدد (نقطه، نماد، کلمه)",
+     "ingredient_evidence": "moderate",
+     "wrapper_evidence": "expert_opinion",
+     "session_minutes": 10,
+     "cautions_fa": [],
+     "refs": []
+    },
+    {
+     "id": "memory_cards_phon",
+     "targets": [
+      "phonological_awareness"
+     ],
+     "domains": [
+      "reading"
+     ],
+     "title": "جفت‌یابی واجی",
+     "how": "جفت = دو تصویر هم‌قافیه یا با صدای آغازین یکسان (سیب–سنگ)؛ کودک نام هر دو را بلند بگوید.",
+     "ladder": [
+      "صدای آغازین",
+      "قافیه",
+      "صدای پایانی"
+     ],
+     "progress_signal": "درصد جفت‌های درست با گفتن بلند نام‌ها",
+     "active_ingredient": "آموزش آگاهی واجی",
+     "ingredient_evidence": "strong",
+     "wrapper_evidence": "expert_opinion",
+     "session_minutes": 10,
+     "cautions_fa": [],
+     "refs": [
+      "ehri2001"
+     ]
+    }
+   ],
+   "brain_regions": [
+    {
+     "region_fa": "قشر پیش‌پیشانی پشتی‌جانبی (dlPFC)",
+     "region_en": "dorsolateral prefrontal cortex (dlPFC)",
+     "skills": [
+      "working_memory_visual"
+     ],
+     "evidence": "moderate"
+    },
+    {
+     "region_fa": "شیار داخل آهیانه‌ای و قشر آهیانه‌ای خلفی",
+     "region_en": "intraparietal sulcus / posterior parietal cortex",
+     "skills": [
+      "working_memory_visual"
+     ],
+     "evidence": "moderate"
+    },
+    {
+     "region_fa": "قشر بینایی اولیه (V1–V4)",
+     "region_en": "early visual cortex (V1-V4)",
+     "skills": [
+      "visual_discrimination"
+     ],
+     "evidence": "limited"
+    },
+    {
+     "region_fa": "شبکهٔ توجه پیشانی–آهیانه‌ای راست",
+     "region_en": "right frontoparietal attention network",
+     "skills": [
+      "sustained_attention"
+     ],
+     "evidence": "limited"
+    },
+    {
+     "region_fa": "تالاموس و سیستم‌های برانگیختگی ساقهٔ مغز",
+     "region_en": "thalamus / brainstem arousal systems",
+     "skills": [
+      "sustained_attention"
+     ],
+     "evidence": "limited"
+    },
+    {
+     "region_fa": "مسیر شکمی بینایی (قشر پس‌سری–گیجگاهی شکمی)",
+     "region_en": "ventral visual stream",
+     "skills": [
+      "visual_discrimination"
+     ],
+     "evidence": "limited"
+    }
+   ]
+  },
+  {
+   "id": "uno",
+   "fa": "اونو",
+   "en": "UNO",
+   "names": [
+    "اونو",
+    "uno"
+   ],
+   "names_exact_only": [],
+   "category": "card",
+   "players": [
+    2,
+    10
+   ],
+   "age": [
+    6,
+    99
+   ],
+   "minutes": [
+    10,
+    25
+   ],
+   "availability": "common",
+   "materials_fa": "کارت‌های اونو",
+   "skills": {
+    "cognitive_flexibility": 0.75,
+    "processing_speed": 0.5,
+    "response_inhibition": 0.4,
+    "sustained_attention": 0.4,
+    "number_sense": 0.3,
+    "working_memory_visual": 0.3
+   },
+   "skill_evidence": {
+    "cognitive_flexibility": "limited",
+    "processing_speed": "limited",
+    "response_inhibition": "limited",
+    "sustained_attention": "limited",
+    "number_sense": "limited",
+    "working_memory_visual": "limited"
+   },
+   "evidence": {
+    "construct_engagement": "limited",
+    "training_transfer": "not_studied",
+    "basis_fa": "تعویض قانون (رنگ یا عدد) نوعی جابه‌جایی مجموعه است؛ شواهد مستقیمی برای خود بازی شناخته نیست.",
+    "refs": []
+   },
+   "cautions_fa": [
+    "کارت‌های رنگی برای کودک کوررنگ دشوارند؛ از شماره و نماد کمک بگیرید."
+   ],
+   "modifications": [
+    {
+     "id": "uno_switch",
+     "targets": [
+      "cognitive_flexibility",
+      "number_sense"
+     ],
+     "domains": [
+      "attention",
+      "math"
+     ],
+     "title": "اونوی قانون‌عوض‌کن",
+     "how": "هر ۳ دور اعلام شود بازی بر پایهٔ رنگ است یا عدد؛ بازیکن باید قانون جاری را بلند بگوید و بعد کارت بیندازد.",
+     "ladder": [
+      "تعویض هر ۵ دور",
+      "هر ۳ دور",
+      "هر دور",
+      "قانون سوم: زوج/فرد"
+     ],
+     "progress_signal": "تعداد کارت‌های برخلاف قانون جاری در یک بازی",
+     "active_ingredient": "تمرین جابه‌جایی قانون با اعلام کلامی",
+     "ingredient_evidence": "limited",
+     "wrapper_evidence": "expert_opinion",
+     "session_minutes": 15,
+     "cautions_fa": [],
+     "refs": []
+    },
+    {
+     "id": "uno_aloud",
+     "targets": [
+      "working_memory_auditory"
+     ],
+     "domains": [
+      "language",
+      "attention"
+     ],
+     "title": "اونوی بلندخوان",
+     "how": "هر کارت با صدای بلند خوانده شود و بازیکن باید کارت‌های دو نوبت اخیر را به ترتیب بگوید.",
+     "ladder": [
+      "یک نوبت اخیر",
+      "دو نوبت",
+      "سه نوبت"
+     ],
+     "progress_signal": "تعداد نوبت‌هایی که درست به یاد می‌آورد",
+     "active_ingredient": "تکرار توالی شنیداری",
+     "ingredient_evidence": "limited",
+     "wrapper_evidence": "expert_opinion",
+     "session_minutes": 10,
+     "cautions_fa": [],
+     "refs": []
+    }
+   ],
+   "brain_regions": [
+    {
+     "region_fa": "قشر کمربندی قدامی (پایش تعارض)",
+     "region_en": "anterior cingulate cortex (ACC)",
+     "skills": [
+      "cognitive_flexibility"
+     ],
+     "evidence": "limited"
+    },
+    {
+     "region_fa": "هستهٔ دم‌دار و عقده‌های قاعده‌ای",
+     "region_en": "caudate / basal ganglia",
+     "skills": [
+      "cognitive_flexibility"
+     ],
+     "evidence": "limited"
+    },
+    {
+     "region_fa": "شبکهٔ کنترل پیشانی–آهیانه‌ای",
+     "region_en": "frontoparietal control network",
+     "skills": [
+      "cognitive_flexibility",
+      "processing_speed"
+     ],
+     "evidence": "limited"
+    },
+    {
+     "region_fa": "اتصال پیشانی تحتانی (IFJ)",
+     "region_en": "inferior frontal junction (IFJ)",
+     "skills": [
+      "cognitive_flexibility"
+     ],
+     "evidence": "limited"
+    },
+    {
+     "region_fa": "یکپارچگی ماده سفید (مسیرهای پیشانی–آهیانه‌ای و جسم پینه‌ای)",
+     "region_en": "white-matter tract integrity",
+     "skills": [
+      "processing_speed"
+     ],
+     "evidence": "limited"
+    }
+   ]
+  },
+  {
+   "id": "simon_says",
+   "fa": "سیمون می‌گوید",
+   "en": "Simon Says",
+   "names": [
+    "سیمون می‌گوید",
+    "سیمون میگه",
+    "سیمون می گوید",
+    "simon says"
+   ],
+   "names_exact_only": [],
+   "category": "physical_verbal",
+   "players": [
+    2,
+    12
+   ],
+   "age": [
+    3,
+    12
+   ],
+   "minutes": [
+    5,
+    15
+   ],
+   "availability": "common",
+   "materials_fa": "بدون وسیله (بازی کلامی–حرکتی)",
+   "skills": {
+    "response_inhibition": 0.9,
+    "working_memory_auditory": 0.7,
+    "sustained_attention": 0.6,
+    "cognitive_flexibility": 0.3
+   },
+   "skill_evidence": {
+    "response_inhibition": "moderate",
+    "working_memory_auditory": "limited",
+    "sustained_attention": "limited",
+    "cognitive_flexibility": "limited"
+   },
+   "evidence": {
+    "construct_engagement": "moderate",
+    "training_transfer": "moderate",
+    "basis_fa": "بازی‌های حلقه‌ای مبتنی بر بازداری حرکتی (از جمله «سیمون می‌گوید») در مطالعات پیش‌دبستانی با بهبود خودتنظیمی رفتاری همراه بوده‌اند؛ پایداری اثر و انتقال به پیشرفت تحصیلی کمتر روشن است.",
+    "refs": [
+     "tominey_mcclelland2011",
+     "diamond_lee2011"
+    ]
+   },
+   "cautions_fa": [
+    "حذف‌شدن از بازی را برای کودک مضطرب حذف نکنید؛ همه تا انتها بازی کنند."
+   ],
+   "modifications": [
+    {
+     "id": "simon_says_chain",
+     "targets": [
+      "working_memory_auditory"
+     ],
+     "domains": [
+      "language",
+      "attention"
+     ],
+     "title": "سیمون زنجیره‌ای",
+     "how": "دستور ۲ مرحله‌ای («دست بزن، بپر»)، سپس ۳ و ۴ مرحله‌ای؛ بدون نمایش حرکت.",
+     "ladder": [
+      "۲ مرحله",
+      "۳ مرحله",
+      "۴ مرحله",
+      "دستور با قید «ولی اگر سیمون نگفت…»"
+     ],
+     "progress_signal": "بیشینهٔ مراحل اجراشده بدون خطا",
+     "active_ingredient": "اجرای دستور کلامی چندمرحله‌ای",
+     "ingredient_evidence": "limited",
+     "wrapper_evidence": "expert_opinion",
+     "session_minutes": 8,
+     "cautions_fa": [],
+     "refs": []
+    },
+    {
+     "id": "simon_says_phon",
+     "targets": [
+      "phonological_awareness",
+      "response_inhibition"
+     ],
+     "domains": [
+      "reading",
+      "spelling"
+     ],
+     "title": "سیمون واجی",
+     "how": "فقط اگر نام شیء با صدای هدف (مثلاً /s/) شروع شد حرکت را انجام دهد؛ در غیر این صورت بی‌حرکت بماند. سپس حرف مربوط را بگوید (س، ص یا ث).",
+     "ladder": [
+      "صدای آغازین ساده",
+      "صدای پایانی",
+      "انتخاب حرف درست برای همان واژه"
+     ],
+     "progress_signal": "درصد پاسخ‌های درست در ۲۰ واژه",
+     "active_ingredient": "آموزش آگاهی واجی و رابطهٔ صدا–حرف",
+     "ingredient_evidence": "strong",
+     "wrapper_evidence": "expert_opinion",
+     "session_minutes": 10,
+     "cautions_fa": [],
+     "refs": [
+      "ehri2001"
+     ]
+    },
+    {
+     "id": "simon_says_syllable",
+     "targets": [
+      "phonological_awareness"
+     ],
+     "domains": [
+      "reading"
+     ],
+     "title": "سیمون هجایی",
+     "how": "کودک هر واژه را با کف‌زدن برای هر هجا بشمارد (کتاب = ۲، مدرسه = ۳)؛ سپس دستور «سیمون می‌گوید فلان‌قدر بپر» همان تعداد هجاست.",
+     "ladder": [
+      "واژه‌های ۱ تا ۲ هجایی",
+      "۳ هجایی",
+      "۴ هجایی"
+     ],
+     "progress_signal": "درصد شمارش درست هجا در ۱۵ واژه",
+     "active_ingredient": "آموزش تقطیع هجایی",
+     "ingredient_evidence": "moderate",
+     "wrapper_evidence": "expert_opinion",
+     "session_minutes": 8,
+     "cautions_fa": [],
+     "refs": []
+    }
+   ],
+   "brain_regions": [
+    {
+     "region_fa": "قشر کمربندی قدامی (پایش تعارض)",
+     "region_en": "anterior cingulate cortex (ACC)",
+     "skills": [
+      "response_inhibition"
+     ],
+     "evidence": "moderate"
+    },
+    {
+     "region_fa": "قشر پیش‌پیشانی پشتی‌جانبی (dlPFC)",
+     "region_en": "dorsolateral prefrontal cortex (dlPFC)",
+     "skills": [
+      "response_inhibition",
+      "working_memory_auditory"
+     ],
+     "evidence": "moderate"
+    },
+    {
+     "region_fa": "ناحیهٔ پیش‌حرکتی تکمیلی (pre-SMA)",
+     "region_en": "pre-supplementary motor area (pre-SMA)",
+     "skills": [
+      "response_inhibition"
+     ],
+     "evidence": "moderate"
+    },
+    {
+     "region_fa": "شکنج پیشانی تحتانی راست (rIFG)",
+     "region_en": "right inferior frontal gyrus (rIFG)",
+     "skills": [
+      "response_inhibition"
+     ],
+     "evidence": "moderate"
+    },
+    {
+     "region_fa": "شکنج پیشانی تحتانی چپ (ناحیهٔ بروکا)",
+     "region_en": "left inferior frontal gyrus (Broca)",
+     "skills": [
+      "working_memory_auditory"
+     ],
+     "evidence": "limited"
+    },
+    {
+     "region_fa": "قشر آهیانه‌ای تحتانی چپ",
+     "region_en": "left inferior parietal cortex",
+     "skills": [
+      "working_memory_auditory"
+     ],
+     "evidence": "limited"
+    },
+    {
+     "region_fa": "شبکهٔ توجه پیشانی–آهیانه‌ای راست",
+     "region_en": "right frontoparietal attention network",
+     "skills": [
+      "sustained_attention"
+     ],
+     "evidence": "limited"
+    },
+    {
+     "region_fa": "تالاموس و سیستم‌های برانگیختگی ساقهٔ مغز",
+     "region_en": "thalamus / brainstem arousal systems",
+     "skills": [
+      "sustained_attention"
+     ],
+     "evidence": "limited"
+    }
+   ]
+  },
+  {
+   "id": "dominoes",
+   "fa": "دومینو",
+   "en": "Dominoes",
+   "names": [
+    "دومینو",
+    "domino",
+    "dominoes"
+   ],
+   "names_exact_only": [],
+   "category": "board",
+   "players": [
+    2,
+    4
+   ],
+   "age": [
+    4,
+    99
+   ],
+   "minutes": [
+    10,
+    20
+   ],
+   "availability": "common",
+   "materials_fa": "قطعات دومینو یا دومینوی دست‌ساز",
+   "skills": {
+    "number_sense": 0.8,
+    "arithmetic_fluency": 0.5,
+    "visual_discrimination": 0.5,
+    "planning": 0.5,
+    "sustained_attention": 0.4,
+    "working_memory_visual": 0.3
+   },
+   "skill_evidence": {
+    "number_sense": "moderate",
+    "arithmetic_fluency": "limited",
+    "visual_discrimination": "limited",
+    "planning": "limited",
+    "sustained_attention": "limited",
+    "working_memory_visual": "limited"
+   },
+   "evidence": {
+    "construct_engagement": "moderate",
+    "training_transfer": "limited",
+    "basis_fa": "تطبیق الگوی نقطه‌ها شناخت کمیت (subitizing) را تمرین می‌دهد؛ شواهد مستقیم برای اثر تمرینی دومینو بر ریاضی اندک است.",
+    "refs": []
+   },
+   "cautions_fa": [],
+   "modifications": [
+    {
+     "id": "dominoes_sum",
+     "targets": [
+      "number_sense",
+      "arithmetic_fluency"
+     ],
+     "domains": [
+      "math"
+     ],
+     "title": "دومینوی جمع",
+     "how": "مجموع نقطه‌های دو سر قطعه‌ای که می‌گذارید باید برابر «عدد هدف» دور باشد؛ عدد هدف را هر دور عوض کنید.",
+     "ladder": [
+      "شناخت الگوی نقطه بدون شمارش",
+      "عدد هدف ≤ ۶",
+      "عدد هدف ≤ ۱۲",
+      "هدف: تفاضل دو سر"
+     ],
+     "progress_signal": "درصد قطعات درست‌گذاشته‌شده بدون شمارش تک‌به‌تک",
+     "active_ingredient": "تمرین بازیابی حقایق جمع",
+     "ingredient_evidence": "moderate",
+     "wrapper_evidence": "expert_opinion",
+     "session_minutes": 12,
+     "cautions_fa": [],
+     "refs": []
+    },
+    {
+     "id": "dominoes_word",
+     "targets": [
+      "orthographic_mapping",
+      "phonological_awareness"
+     ],
+     "domains": [
+      "reading",
+      "spelling"
+     ],
+     "title": "دومینوی واژه",
+     "how": "هر سر قطعه یک واژه است؛ اتصال فقط وقتی مجاز است که دو واژه قافیه یا حرف پایانی/آغازین یکسان داشته باشند.",
+     "ladder": [
+      "تطبیق حرف آغازین",
+      "تطبیق حرف پایانی",
+      "قافیه",
+      "تطبیق حرف با املای هم‌آوا"
+     ],
+     "progress_signal": "درصد اتصال‌های درست در یک دست",
+     "active_ingredient": "آموزش دانش حرف و رابطهٔ صدا–نویسه",
+     "ingredient_evidence": "moderate",
+     "wrapper_evidence": "expert_opinion",
+     "session_minutes": 12,
+     "cautions_fa": [],
+     "refs": []
+    }
+   ],
+   "brain_regions": [
+    {
+     "region_fa": "شیار داخل آهیانه‌ای دوطرفه (IPS)",
+     "region_en": "bilateral intraparietal sulcus (IPS)",
+     "skills": [
+      "number_sense",
+      "arithmetic_fluency"
+     ],
+     "evidence": "moderate"
+    },
+    {
+     "region_fa": "هستهٔ دم‌دار و عقده‌های قاعده‌ای",
+     "region_en": "caudate / basal ganglia",
+     "skills": [
+      "planning"
+     ],
+     "evidence": "limited"
+    },
+    {
+     "region_fa": "قشر پیش‌پیشانی پشتی‌جانبی (dlPFC)",
+     "region_en": "dorsolateral prefrontal cortex (dlPFC)",
+     "skills": [
+      "planning"
+     ],
+     "evidence": "limited"
+    },
+    {
+     "region_fa": "قشر بینایی اولیه (V1–V4)",
+     "region_en": "early visual cortex (V1-V4)",
+     "skills": [
+      "visual_discrimination"
+     ],
+     "evidence": "limited"
+    },
+    {
+     "region_fa": "شیار داخل آهیانه‌ای و قشر آهیانه‌ای خلفی",
+     "region_en": "intraparietal sulcus / posterior parietal cortex",
+     "skills": [
+      "planning"
+     ],
+     "evidence": "limited"
+    },
+    {
+     "region_fa": "قشر زاویه‌ای چپ (بازیابی حقایق کلامی)",
+     "region_en": "left angular gyrus",
+     "skills": [
+      "arithmetic_fluency"
+     ],
+     "evidence": "limited"
+    },
+    {
+     "region_fa": "مسیر شکمی بینایی (قشر پس‌سری–گیجگاهی شکمی)",
+     "region_en": "ventral visual stream",
+     "skills": [
+      "visual_discrimination"
+     ],
+     "evidence": "limited"
+    }
+   ]
+  },
+  {
+   "id": "chess",
+   "fa": "شطرنج",
+   "en": "Chess",
+   "names": [
+    "شطرنج",
+    "chess"
+   ],
+   "names_exact_only": [],
+   "category": "board",
+   "players": [
+    2,
+    2
+   ],
+   "age": [
+    5,
+    99
+   ],
+   "minutes": [
+    15,
+    60
+   ],
+   "availability": "common",
+   "materials_fa": "صفحه و مهره",
+   "skills": {
+    "planning": 0.9,
+    "sustained_attention": 0.7,
+    "working_memory_visual": 0.7,
+    "cognitive_flexibility": 0.6,
+    "response_inhibition": 0.6,
+    "visuospatial_reasoning": 0.5,
+    "processing_speed": 0.3
+   },
+   "skill_evidence": {
+    "planning": "moderate",
+    "sustained_attention": "limited",
+    "working_memory_visual": "moderate",
+    "cognitive_flexibility": "limited",
+    "response_inhibition": "limited",
+    "visuospatial_reasoning": "limited",
+    "processing_speed": "limited"
+   },
+   "evidence": {
+    "construct_engagement": "moderate",
+    "training_transfer": "limited",
+    "basis_fa": "مهارت شطرنج با برنامه‌ریزی و حافظهٔ دیداری همبسته است؛ اما فراتحلیل‌ها نشان می‌دهند اثر آموزش شطرنج بر پیشرفت تحصیلی/شناختی عمومی ناچیز یا نامطمئن است، به‌ویژه در پژوهش‌های با گروه کنترل فعال.",
+    "refs": [
+     "sala_gobet2016",
+     "simons2016"
+    ]
+   },
+   "cautions_fa": [
+    "بازی طولانی برای کودک با توجه ناپایدار دشوار است؛ از نسخهٔ پیاده‌ها یا صفحهٔ کوچک شروع کنید.",
+    "حریف هم‌سطح انتخاب کنید تا شکست‌های پیاپی انگیزه را نکُشد."
+   ],
+   "modifications": [
+    {
+     "id": "chess_pawns",
+     "targets": [
+      "planning",
+      "response_inhibition"
+     ],
+     "domains": [
+      "attention"
+     ],
+     "title": "شطرنج پیاده‌ها",
+     "how": "هر دو طرف فقط پیاده‌ها را دارند؛ هدف رساندن یک پیاده به آخرین خط است. قوانین ساده، تمرکز بر برنامه‌ریزی.",
+     "ladder": [
+      "پیاده‌ها روی صفحهٔ ۵×۵",
+      "صفحهٔ کامل فقط با پیاده",
+      "افزودن اسب",
+      "بازی کامل"
+     ],
+     "progress_signal": "تعداد حرکات شتاب‌زده (بدون بررسی پاسخ حریف) در یک بازی",
+     "active_ingredient": "تمرین برنامه‌ریزی با قوانین ساده‌شده",
+     "ingredient_evidence": "limited",
+     "wrapper_evidence": "expert_opinion",
+     "session_minutes": 20,
+     "cautions_fa": [],
+     "refs": []
+    },
+    {
+     "id": "chess_stop",
+     "targets": [
+      "response_inhibition",
+      "planning"
+     ],
+     "domains": [
+      "attention"
+     ],
+     "title": "شطرنج توقف–بررسی",
+     "how": "پیش از هر حرکت کودک سه جملهٔ ثابت را بگوید: «حریف چه تهدیدی دارد؟ مهره‌ام امن است؟ بهترین گزینه کدام است؟» سپس حرکت کند.",
+     "ladder": [
+      "مربی یادآوری می‌کند",
+      "کودک با کارت یادآور",
+      "فقط در حرکات حساس",
+      "درونی‌شده"
+     ],
+     "progress_signal": "درصد حرکاتی که پیش از آن بررسی کلامی انجام شده",
+     "active_ingredient": "چک‌لیست خودپایشی «توقف–فکر–عمل»",
+     "ingredient_evidence": "moderate",
+     "wrapper_evidence": "expert_opinion",
+     "session_minutes": 20,
+     "cautions_fa": [],
+     "refs": []
+    }
+   ],
+   "brain_regions": [
+    {
+     "region_fa": "هستهٔ دم‌دار و عقده‌های قاعده‌ای",
+     "region_en": "caudate / basal ganglia",
+     "skills": [
+      "planning",
+      "cognitive_flexibility"
+     ],
+     "evidence": "moderate"
+    },
+    {
+     "region_fa": "قشر پیش‌پیشانی پشتی‌جانبی (dlPFC)",
+     "region_en": "dorsolateral prefrontal cortex (dlPFC)",
+     "skills": [
+      "planning",
+      "working_memory_visual",
+      "response_inhibition"
+     ],
+     "evidence": "moderate"
+    },
+    {
+     "region_fa": "شیار داخل آهیانه‌ای و قشر آهیانه‌ای خلفی",
+     "region_en": "intraparietal sulcus / posterior parietal cortex",
+     "skills": [
+      "planning",
+      "working_memory_visual",
+      "visuospatial_reasoning"
+     ],
+     "evidence": "moderate"
+    },
+    {
+     "region_fa": "قشر کمربندی قدامی (پایش تعارض)",
+     "region_en": "anterior cingulate cortex (ACC)",
+     "skills": [
+      "cognitive_flexibility",
+      "response_inhibition"
+     ],
+     "evidence": "limited"
+    },
+    {
+     "region_fa": "مسیر پشتی بینایی",
+     "region_en": "dorsal visual stream",
+     "skills": [
+      "visuospatial_reasoning"
+     ],
+     "evidence": "limited"
+    },
+    {
+     "region_fa": "شبکهٔ کنترل پیشانی–آهیانه‌ای",
+     "region_en": "frontoparietal control network",
+     "skills": [
+      "cognitive_flexibility"
+     ],
+     "evidence": "limited"
+    },
+    {
+     "region_fa": "اتصال پیشانی تحتانی (IFJ)",
+     "region_en": "inferior frontal junction (IFJ)",
+     "skills": [
+      "cognitive_flexibility"
+     ],
+     "evidence": "limited"
+    },
+    {
+     "region_fa": "ناحیهٔ پیش‌حرکتی تکمیلی (pre-SMA)",
+     "region_en": "pre-supplementary motor area (pre-SMA)",
+     "skills": [
+      "response_inhibition"
+     ],
+     "evidence": "limited"
+    },
+    {
+     "region_fa": "شبکهٔ توجه پیشانی–آهیانه‌ای راست",
+     "region_en": "right frontoparietal attention network",
+     "skills": [
+      "sustained_attention"
+     ],
+     "evidence": "limited"
+    },
+    {
+     "region_fa": "شکنج پیشانی تحتانی راست (rIFG)",
+     "region_en": "right inferior frontal gyrus (rIFG)",
+     "skills": [
+      "response_inhibition"
+     ],
+     "evidence": "limited"
+    },
+    {
+     "region_fa": "تالاموس و سیستم‌های برانگیختگی ساقهٔ مغز",
+     "region_en": "thalamus / brainstem arousal systems",
+     "skills": [
+      "sustained_attention"
+     ],
+     "evidence": "limited"
+    }
+   ]
+  },
+  {
+   "id": "monchi",
+   "fa": "منچ",
+   "en": "Ludo (Mensch ärgere dich nicht)",
+   "names": [
+    "منچ",
+    "ludo"
+   ],
+   "names_exact_only": [],
+   "category": "board",
+   "players": [
+    2,
+    4
+   ],
+   "age": [
+    5,
+    99
+   ],
+   "minutes": [
+    15,
+    40
+   ],
+   "availability": "common",
+   "materials_fa": "صفحه، مهره، تاس",
+   "skills": {
+    "number_sense": 0.5,
+    "planning": 0.4,
+    "arithmetic_fluency": 0.35,
+    "response_inhibition": 0.35,
+    "cognitive_flexibility": 0.3,
+    "sustained_attention": 0.3
+   },
+   "skill_evidence": {
+    "number_sense": "limited",
+    "planning": "limited",
+    "arithmetic_fluency": "limited",
+    "response_inhibition": "limited",
+    "cognitive_flexibility": "limited",
+    "sustained_attention": "limited"
+   },
+   "evidence": {
+    "construct_engagement": "limited",
+    "training_transfer": "limited",
+    "basis_fa": "در پژوهش‌های بازی‌های عددی، تختهٔ خطی با عددهای متوالی به شناخت عدد کمک کرده و تختهٔ حلقوی چنین اثری نشان نداده است؛ مسیر منچ حلقوی است، پس بدون تغییر برای حس عدد توصیه نمی‌شود.",
+    "refs": [
+     "siegler_ramani2009"
+    ]
+   },
+   "cautions_fa": [
+    "اخراج مهرهٔ حریف و بازی طولانی برای کودک حساس به باخت ناخوشایند است؛ نسخهٔ همکارانه (بدون اخراج) استفاده کنید."
+   ],
+   "modifications": [
+    {
+     "id": "monchi_count",
+     "targets": [
+      "number_sense",
+      "arithmetic_fluency"
+     ],
+     "domains": [
+      "math"
+     ],
+     "title": "منچ شمارش‌محور",
+     "how": "هنگام حرکت، کودک شماره‌های خانه‌ها را بلند بگوید و از خانهٔ فعلی به جلو بشمارد؛ با دو تاس، مجموع را پیش از حرکت بگوید.",
+     "ladder": [
+      "شمارش تک‌به‌تک",
+      "شمارش از خانهٔ فعلی (ادامه‌شماری)",
+      "جمع دو تاس بدون شمارش"
+     ],
+     "progress_signal": "درصد جمع‌های درست دو تاس بدون شمارش",
+     "active_ingredient": "شمارش بلند و ادامه‌شماری",
+     "ingredient_evidence": "limited",
+     "wrapper_evidence": "expert_opinion",
+     "session_minutes": 15,
+     "cautions_fa": [
+      "اثر پژوهشی مربوط به تختهٔ خطی است؛ برای همان هدف از «مار و پله» استفاده کنید."
+     ],
+     "refs": []
+    },
+    {
+     "id": "monchi_compare",
+     "targets": [
+      "planning",
+      "cognitive_flexibility"
+     ],
+     "domains": [
+      "attention"
+     ],
+     "title": "منچ مقایسه‌ای",
+     "how": "هر نوبت دو گزینهٔ حرکت را بلند مقایسه کند («اگر این مهره را ببرم… و اگر آن را…») و یکی را با دلیل انتخاب کند.",
+     "ladder": [
+      "مقایسهٔ دو گزینه",
+      "ذکر یک دلیل",
+      "ذکر خطر و فایده"
+     ],
+     "progress_signal": "درصد نوبت‌هایی که دلیل کلامی دارد",
+     "active_ingredient": "برنامه‌ریزی شرطی (اگر… آنگاه…) با بیان کلامی",
+     "ingredient_evidence": "limited",
+     "wrapper_evidence": "expert_opinion",
+     "session_minutes": 15,
+     "cautions_fa": [],
+     "refs": []
+    }
+   ],
+   "brain_regions": [
+    {
+     "region_fa": "شیار داخل آهیانه‌ای دوطرفه (IPS)",
+     "region_en": "bilateral intraparietal sulcus (IPS)",
+     "skills": [
+      "number_sense"
+     ],
+     "evidence": "limited"
+    }
+   ]
+  },
+  {
+   "id": "snakes_ladders",
+   "fa": "مار و پله",
+   "en": "Snakes and Ladders",
+   "names": [
+    "مار و پله",
+    "مارپله",
+    "مار پله",
+    "snakes and ladders"
+   ],
+   "names_exact_only": [],
+   "category": "board",
+   "players": [
+    2,
+    4
+   ],
+   "age": [
+    3,
+    99
+   ],
+   "minutes": [
+    10,
+    25
+   ],
+   "availability": "common",
+   "materials_fa": "تختهٔ ۱ تا ۱۰۰ با ردیف‌های متوالی، تاس، مهره",
+   "skills": {
+    "number_sense": 0.85,
+    "arithmetic_fluency": 0.4,
+    "sustained_attention": 0.3
+   },
+   "skill_evidence": {
+    "number_sense": "moderate",
+    "arithmetic_fluency": "limited",
+    "sustained_attention": "limited"
+   },
+   "evidence": {
+    "construct_engagement": "moderate",
+    "training_transfer": "moderate",
+    "basis_fa": "در مطالعات پیش‌دبستانی/مهدکودک، بازی تخته‌ای عددی خطی با گفتن شماره‌های خانه‌ها به بهبود پایدار دانش عددی منجر شده است؛ شواهد برای کودکان ایرانی و برای نسخهٔ مار و پله با دقت همان طرح موجود نیست.",
+    "refs": [
+     "ramani_siegler2008",
+     "siegler_ramani2009"
+    ]
+   },
+   "cautions_fa": [
+    "اثر پژوهشی مربوط به تخته‌های خطی با عددهای متوالی و گفتن شماره هنگام حرکت است؛ بدون شمارش‌گویی، مار و پله صرفاً بازی شانس است.",
+    "تخته‌های بدون شماره یا حلقوی همان اثر را نمی‌دهند."
+   ],
+   "modifications": [
+    {
+     "id": "snakes_ladders_line",
+     "targets": [
+      "number_sense"
+     ],
+     "domains": [
+      "math"
+     ],
+     "title": "مار و پله با شماره‌گویی",
+     "how": "هنگام حرکت، کودک شمارهٔ هر خانه‌ای را که از آن می‌گذرد بلند بگوید (نه فقط تعداد گام‌ها)؛ پس از ۵ دقیقه بپرسید: «اگر روی ۴۷ هستی، ۵ خانه جلوتر کجاست؟»",
+     "ladder": [
+      "گفتن شماره هنگام حرکت",
+      "گفتن شمارهٔ مقصد پیش از حرکت",
+      "پیش‌بینی مقصد",
+      "مقایسه: کدام خانه بزرگ‌تر است؟"
+     ],
+     "progress_signal": "درستی پیش‌بینی مقصد و مقایسهٔ دو خانه",
+     "active_ingredient": "نمایش خطی بزرگی عدد با شماره‌گویی هنگام حرکت",
+     "ingredient_evidence": "moderate",
+     "wrapper_evidence": "expert_opinion",
+     "session_minutes": 12,
+     "cautions_fa": [],
+     "refs": [
+      "ramani_siegler2008",
+      "siegler_ramani2009"
+     ]
+    },
+    {
+     "id": "snakes_ladders_calc",
+     "targets": [
+      "arithmetic_fluency",
+      "number_sense"
+     ],
+     "domains": [
+      "math"
+     ],
+     "title": "مار و پلهٔ محاسبه‌ای",
+     "how": "مقدار تاس به‌عنوان «جمع» یا «تفریق» با مبدأ شمارهٔ خانه خوانده شود و کودک شمارهٔ مقصد را پیش از حرکت محاسبه کند.",
+     "ladder": [
+      "جمع تا ۲۰ در بازهٔ ۱ تا ۲۰",
+      "جمع تا ۱۰۰",
+      "ترکیب جمع و تفریق"
+     ],
+     "progress_signal": "درصد مقصدهای درست محاسبه‌شده پیش از حرکت",
+     "active_ingredient": "محاسبهٔ ذهنی روی خط عدد",
+     "ingredient_evidence": "moderate",
+     "wrapper_evidence": "expert_opinion",
+     "session_minutes": 15,
+     "cautions_fa": [],
+     "refs": []
+    }
+   ],
+   "brain_regions": [
+    {
+     "region_fa": "شیار داخل آهیانه‌ای دوطرفه (IPS)",
+     "region_en": "bilateral intraparietal sulcus (IPS)",
+     "skills": [
+      "number_sense"
+     ],
+     "evidence": "moderate"
+    }
+   ]
+  },
+  {
+   "id": "rubik",
+   "fa": "مکعب روبیک",
+   "en": "Rubik's Cube",
+   "names": [
+    "روبیک",
+    "مکعب روبیک",
+    "rubik",
+    "rubiks cube"
+   ],
+   "names_exact_only": [],
+   "category": "puzzle",
+   "players": [
+    1,
+    1
+   ],
+   "age": [
+    7,
+    99
+   ],
+   "minutes": [
+    10,
+    40
+   ],
+   "availability": "common",
+   "materials_fa": "روبیک ۳×۳ یا ۲×۲",
+   "skills": {
+    "visuospatial_reasoning": 0.8,
+    "planning": 0.7,
+    "working_memory_visual": 0.6,
+    "sustained_attention": 0.6,
+    "fine_motor_coordination": 0.5,
+    "cognitive_flexibility": 0.4,
+    "response_inhibition": 0.3
+   },
+   "skill_evidence": {
+    "visuospatial_reasoning": "limited",
+    "planning": "limited",
+    "working_memory_visual": "limited",
+    "sustained_attention": "limited",
+    "fine_motor_coordination": "limited",
+    "cognitive_flexibility": "limited",
+    "response_inhibition": "limited"
+   },
+   "evidence": {
+    "construct_engagement": "limited",
+    "training_transfer": "not_studied",
+    "basis_fa": "شواهد مستقیمی برای تمرین با روبیک شناخته نیست؛ حل با الگوریتم حفظی بیشتر حافظهٔ رویه‌ای است تا استدلال فضایی.",
+    "refs": []
+   },
+   "cautions_fa": [
+    "برای کودک با تحمل ناکامی پایین، با ۲×۲ و یک وجه شروع کنید."
+   ],
+   "modifications": [
+    {
+     "id": "rubik_steps",
+     "targets": [
+      "planning",
+      "working_memory_visual"
+     ],
+     "domains": [
+      "attention"
+     ],
+     "title": "روبیک ۲×۲ گام‌به‌گام",
+     "how": "با راهنمای تصویری مرحله‌ای حل کنید؛ هر مرحله نام بگیرد و کودک آن را پیش از اجرا توضیح دهد.",
+     "ladder": [
+      "یک مرحله با راهنما",
+      "دو مرحله",
+      "تمام مراحل با راهنما",
+      "بدون راهنما"
+     ],
+     "progress_signal": "تعداد مراحلی که بدون نگاه به راهنما اجرا می‌کند",
+     "active_ingredient": "تقسیم تکلیف به گام‌های کوچک (task analysis) و تکه‌سازی",
+     "ingredient_evidence": "moderate",
+     "wrapper_evidence": "expert_opinion",
+     "session_minutes": 20,
+     "cautions_fa": [],
+     "refs": []
+    },
+    {
+     "id": "rubik_face",
+     "targets": [
+      "visuospatial_reasoning",
+      "planning"
+     ],
+     "domains": [
+      "attention"
+     ],
+     "title": "روبیک یک وجه",
+     "how": "هدف فقط تکمیل یک وجه است؛ کودک پیش از حرکت جای قطعهٔ بعدی را نشان دهد.",
+     "ladder": [
+      "قطعات گوشه",
+      "قطعات لبه",
+      "یک وجه کامل"
+     ],
+     "progress_signal": "تعداد حرکت‌های لازم برای تکمیل وجه",
+     "active_ingredient": "حل مسئلهٔ فضایی در هدف‌های کوچک",
+     "ingredient_evidence": "limited",
+     "wrapper_evidence": "expert_opinion",
+     "session_minutes": 15,
+     "cautions_fa": [],
+     "refs": []
+    }
+   ],
+   "brain_regions": [
+    {
+     "region_fa": "هستهٔ دم‌دار و عقده‌های قاعده‌ای",
+     "region_en": "caudate / basal ganglia",
+     "skills": [
+      "planning",
+      "fine_motor_coordination"
+     ],
+     "evidence": "limited"
+    },
+    {
+     "region_fa": "مخچه",
+     "region_en": "cerebellum",
+     "skills": [
+      "fine_motor_coordination"
+     ],
+     "evidence": "limited"
+    },
+    {
+     "region_fa": "مسیر پشتی بینایی",
+     "region_en": "dorsal visual stream",
+     "skills": [
+      "visuospatial_reasoning"
+     ],
+     "evidence": "limited"
+    },
+    {
+     "region_fa": "قشر پیش‌پیشانی پشتی‌جانبی (dlPFC)",
+     "region_en": "dorsolateral prefrontal cortex (dlPFC)",
+     "skills": [
+      "planning",
+      "working_memory_visual"
+     ],
+     "evidence": "limited"
+    },
+    {
+     "region_fa": "شیار داخل آهیانه‌ای و قشر آهیانه‌ای خلفی",
+     "region_en": "intraparietal sulcus / posterior parietal cortex",
+     "skills": [
+      "visuospatial_reasoning",
+      "planning",
+      "working_memory_visual"
+     ],
+     "evidence": "limited"
+    },
+    {
+     "region_fa": "قشر حرکتی و پیش‌حرکتی",
+     "region_en": "primary motor and premotor cortex",
+     "skills": [
+      "fine_motor_coordination"
+     ],
+     "evidence": "limited"
+    },
+    {
+     "region_fa": "شبکهٔ توجه پیشانی–آهیانه‌ای راست",
+     "region_en": "right frontoparietal attention network",
+     "skills": [
+      "sustained_attention"
+     ],
+     "evidence": "limited"
+    },
+    {
+     "region_fa": "تالاموس و سیستم‌های برانگیختگی ساقهٔ مغز",
+     "region_en": "thalamus / brainstem arousal systems",
+     "skills": [
+      "sustained_attention"
+     ],
+     "evidence": "limited"
+    }
+   ]
+  },
+  {
+   "id": "jigsaw",
+   "fa": "پازل",
+   "en": "Jigsaw puzzle",
+   "names": [
+    "پازل",
+    "jigsaw",
+    "jigsaw puzzle"
+   ],
+   "names_exact_only": [],
+   "category": "puzzle",
+   "players": [
+    1,
+    4
+   ],
+   "age": [
+    3,
+    99
+   ],
+   "minutes": [
+    10,
+    40
+   ],
+   "availability": "common",
+   "materials_fa": "پازل مناسب سن؛ کارت‌های برش‌خوردهٔ دست‌ساز",
+   "skills": {
+    "visuospatial_reasoning": 0.8,
+    "visual_discrimination": 0.7,
+    "sustained_attention": 0.5,
+    "fine_motor_coordination": 0.5,
+    "planning": 0.4,
+    "working_memory_visual": 0.4
+   },
+   "skill_evidence": {
+    "visuospatial_reasoning": "moderate",
+    "visual_discrimination": "moderate",
+    "sustained_attention": "limited",
+    "fine_motor_coordination": "limited",
+    "planning": "limited",
+    "working_memory_visual": "limited"
+   },
+   "evidence": {
+    "construct_engagement": "moderate",
+    "training_transfer": "limited",
+    "basis_fa": "بازی پازل در پیش‌دبستانی با مهارت تبدیل فضایی همبسته گزارش شده است (شواهد همبستگی)؛ اثر تمرینی علّی روشن نیست.",
+    "refs": [
+     "levine2012"
+    ]
+   },
+   "cautions_fa": [],
+   "modifications": [
+    {
+     "id": "jigsaw_word",
+     "targets": [
+      "orthographic_mapping",
+      "visual_discrimination"
+     ],
+     "domains": [
+      "spelling"
+     ],
+     "title": "پازل واژه",
+     "how": "واژه‌ای مثل «صابون» را روی کارت بنویسید و به قطعات حرف‌به‌حرف ببرید؛ کودک قطعات را به ترتیب بچیند، بخواند و بنویسد.",
+     "ladder": [
+      "واژهٔ ۳ حرفی با تصویر",
+      "۴ و ۵ حرفی",
+      "بدون تصویر",
+      "قطعات از دو واژهٔ هم‌آوا مخلوط"
+     ],
+     "progress_signal": "درصد واژه‌هایی که درست چیده و بعد درست نوشته می‌شود",
+     "active_ingredient": "ساخت و بازسازی املای واژه با نویسه‌های عینی",
+     "ingredient_evidence": "moderate",
+     "wrapper_evidence": "expert_opinion",
+     "session_minutes": 12,
+     "cautions_fa": [],
+     "refs": []
+    },
+    {
+     "id": "jigsaw_sentence",
+     "targets": [
+      "orthographic_mapping",
+      "phonological_awareness"
+     ],
+     "domains": [
+      "reading",
+      "writing"
+     ],
+     "title": "پازل جمله",
+     "how": "جمله‌ای ساده را به واژه‌های جدا ببرید؛ کودک واژه‌ها را مرتب و جمله را بلند بخواند و بنویسد.",
+     "ladder": [
+      "جملهٔ ۳ واژه‌ای",
+      "۴ تا ۵ واژه",
+      "جملهٔ دارای نیم‌فاصله"
+     ],
+     "progress_signal": "درستی ترتیب و املای جمله",
+     "active_ingredient": "ساخت جمله با واژه‌های عینی و بازخوانی",
+     "ingredient_evidence": "limited",
+     "wrapper_evidence": "expert_opinion",
+     "session_minutes": 12,
+     "cautions_fa": [],
+     "refs": []
+    }
+   ],
+   "brain_regions": [
+    {
+     "region_fa": "مسیر پشتی بینایی",
+     "region_en": "dorsal visual stream",
+     "skills": [
+      "visuospatial_reasoning"
+     ],
+     "evidence": "moderate"
+    },
+    {
+     "region_fa": "قشر بینایی اولیه (V1–V4)",
+     "region_en": "early visual cortex (V1-V4)",
+     "skills": [
+      "visual_discrimination"
+     ],
+     "evidence": "moderate"
+    },
+    {
+     "region_fa": "شیار داخل آهیانه‌ای و قشر آهیانه‌ای خلفی",
+     "region_en": "intraparietal sulcus / posterior parietal cortex",
+     "skills": [
+      "visuospatial_reasoning"
+     ],
+     "evidence": "moderate"
+    },
+    {
+     "region_fa": "مسیر شکمی بینایی (قشر پس‌سری–گیجگاهی شکمی)",
+     "region_en": "ventral visual stream",
+     "skills": [
+      "visual_discrimination"
+     ],
+     "evidence": "moderate"
+    },
+    {
+     "region_fa": "هستهٔ دم‌دار و عقده‌های قاعده‌ای",
+     "region_en": "caudate / basal ganglia",
+     "skills": [
+      "fine_motor_coordination"
+     ],
+     "evidence": "limited"
+    },
+    {
+     "region_fa": "مخچه",
+     "region_en": "cerebellum",
+     "skills": [
+      "fine_motor_coordination"
+     ],
+     "evidence": "limited"
+    },
+    {
+     "region_fa": "قشر حرکتی و پیش‌حرکتی",
+     "region_en": "primary motor and premotor cortex",
+     "skills": [
+      "fine_motor_coordination"
+     ],
+     "evidence": "limited"
+    },
+    {
+     "region_fa": "شبکهٔ توجه پیشانی–آهیانه‌ای راست",
+     "region_en": "right frontoparietal attention network",
+     "skills": [
+      "sustained_attention"
+     ],
+     "evidence": "limited"
+    },
+    {
+     "region_fa": "تالاموس و سیستم‌های برانگیختگی ساقهٔ مغز",
+     "region_en": "thalamus / brainstem arousal systems",
+     "skills": [
+      "sustained_attention"
+     ],
+     "evidence": "limited"
+    }
+   ]
+  },
+  {
+   "id": "lego",
+   "fa": "لگو و بلوک‌های ساختنی",
+   "en": "LEGO / building blocks",
+   "names": [
+    "لگو",
+    "lego",
+    "بلوک ساختنی",
+    "بلوک‌های ساختنی"
+   ],
+   "names_exact_only": [],
+   "category": "construction",
+   "players": [
+    1,
+    4
+   ],
+   "age": [
+    4,
+    99
+   ],
+   "minutes": [
+    15,
+    60
+   ],
+   "availability": "common",
+   "materials_fa": "آجرهای لگو یا بلوک‌های ساختنی",
+   "skills": {
+    "fine_motor_coordination": 0.8,
+    "visuospatial_reasoning": 0.8,
+    "planning": 0.7,
+    "working_memory_visual": 0.5,
+    "sustained_attention": 0.5,
+    "cognitive_flexibility": 0.4
+   },
+   "skill_evidence": {
+    "fine_motor_coordination": "moderate",
+    "visuospatial_reasoning": "moderate",
+    "planning": "limited",
+    "working_memory_visual": "limited",
+    "sustained_attention": "limited",
+    "cognitive_flexibility": "limited"
+   },
+   "evidence": {
+    "construct_engagement": "moderate",
+    "training_transfer": "limited",
+    "basis_fa": "مهارت ساخت‌وساز در پیش‌دبستانی با مهارت‌های فضایی و ریاضی اولیه همبسته گزارش شده است (همبستگی)؛ اثر تمرینی علّی روشن نیست.",
+    "refs": [
+     "verdine2014"
+    ]
+   },
+   "cautions_fa": [
+    "قطعات ریز برای کودکان زیر ۳ سال خطر خفگی دارد.",
+    "کودک با حساسیت لمسی ممکن است از لمس آجرها ناراحت شود."
+   ],
+   "modifications": [
+    {
+     "id": "lego_describe",
+     "targets": [
+      "working_memory_auditory",
+      "planning"
+     ],
+     "domains": [
+      "language"
+     ],
+     "title": "لگوی توصیف‌گر",
+     "how": "دو نفر پشت به پشت: یکی ساختهٔ خود را فقط با کلام توصیف می‌کند و دیگری با همان آجرها می‌سازد؛ سپس مقایسه و گفتگو دربارهٔ اشتباه‌ها.",
+     "ladder": [
+      "۳ آجر",
+      "۵ آجر",
+      "۸ آجر",
+      "جابه‌جایی نقش"
+     ],
+     "progress_signal": "دقت ساختهٔ شنونده نسبت به الگو",
+     "active_ingredient": "توصیف و درک دقیق کلامی توالی",
+     "ingredient_evidence": "limited",
+     "wrapper_evidence": "expert_opinion",
+     "session_minutes": 15,
+     "cautions_fa": [],
+     "refs": []
+    },
+    {
+     "id": "lego_letters",
+     "targets": [
+      "orthographic_mapping",
+      "fine_motor_coordination"
+     ],
+     "domains": [
+      "handwriting",
+      "spelling"
+     ],
+     "title": "لگوی حرف‌ساز",
+     "how": "شکل حروف ساده (ا، د، و، ر) را با آجرها بسازید؛ کودک جهت حرکت قلم هنگام نوشتن همان حرف را با انگشت دنبال و صدا و نام حرف را بگوید.",
+     "ladder": [
+      "حروف غیرچسبان (ا د ر و)",
+      "حروف دندانه‌دار (ب پ ت)",
+      "حروف با نقطه",
+      "نوشتن همان حرف روی کاغذ"
+     ],
+     "progress_signal": "درستی شکل و جهت حرکت در نوشتن همان حرف",
+     "active_ingredient": "آموزش صریح شکل‌گیری حرف همراه با تجربهٔ لمسی",
+     "ingredient_evidence": "limited",
+     "wrapper_evidence": "expert_opinion",
+     "session_minutes": 12,
+     "cautions_fa": [
+      "اثر آموزش صریح دست‌خط ثابت‌شده است؛ ساختن حروف با آجر فقط یک ابزار کمکی تجربهٔ لمسی است."
+     ],
+     "refs": [
+      "santangelo_graham2016"
+     ]
+    },
+    {
+     "id": "lego_array",
+     "targets": [
+      "number_sense",
+      "arithmetic_fluency"
+     ],
+     "domains": [
+      "math"
+     ],
+     "title": "لگوی ضرب و کسر",
+     "how": "آجر ۲×۴ را به‌عنوان آرایهٔ ۲ ردیف ۴تایی ببینید؛ ضرب را با آرایه، و کسر را با پوشاندن آجر به قطعات هم‌اندازه نشان دهید.",
+     "ladder": [
+      "شمارش برجستگی‌ها",
+      "ضرب به‌صورت آرایه",
+      "کسر ساده با پوشاندن",
+      "جمع کسرهای هم‌مخرج"
+     ],
+     "progress_signal": "تبدیل آرایه به جملهٔ ضرب و بالعکس بدون شمارش",
+     "active_ingredient": "توالی عینی ← تصویری ← نمادین در آموزش ریاضی",
+     "ingredient_evidence": "moderate",
+     "wrapper_evidence": "expert_opinion",
+     "session_minutes": 15,
+     "cautions_fa": [],
+     "refs": []
+    }
+   ],
+   "brain_regions": [
+    {
+     "region_fa": "هستهٔ دم‌دار و عقده‌های قاعده‌ای",
+     "region_en": "caudate / basal ganglia",
+     "skills": [
+      "fine_motor_coordination",
+      "planning"
+     ],
+     "evidence": "moderate"
+    },
+    {
+     "region_fa": "مخچه",
+     "region_en": "cerebellum",
+     "skills": [
+      "fine_motor_coordination"
+     ],
+     "evidence": "moderate"
+    },
+    {
+     "region_fa": "مسیر پشتی بینایی",
+     "region_en": "dorsal visual stream",
+     "skills": [
+      "visuospatial_reasoning"
+     ],
+     "evidence": "moderate"
+    },
+    {
+     "region_fa": "شیار داخل آهیانه‌ای و قشر آهیانه‌ای خلفی",
+     "region_en": "intraparietal sulcus / posterior parietal cortex",
+     "skills": [
+      "visuospatial_reasoning",
+      "planning",
+      "working_memory_visual"
+     ],
+     "evidence": "moderate"
+    },
+    {
+     "region_fa": "قشر حرکتی و پیش‌حرکتی",
+     "region_en": "primary motor and premotor cortex",
+     "skills": [
+      "fine_motor_coordination"
+     ],
+     "evidence": "moderate"
+    },
+    {
+     "region_fa": "قشر پیش‌پیشانی پشتی‌جانبی (dlPFC)",
+     "region_en": "dorsolateral prefrontal cortex (dlPFC)",
+     "skills": [
+      "planning",
+      "working_memory_visual"
+     ],
+     "evidence": "limited"
+    },
+    {
+     "region_fa": "شبکهٔ توجه پیشانی–آهیانه‌ای راست",
+     "region_en": "right frontoparietal attention network",
+     "skills": [
+      "sustained_attention"
+     ],
+     "evidence": "limited"
+    },
+    {
+     "region_fa": "تالاموس و سیستم‌های برانگیختگی ساقهٔ مغز",
+     "region_en": "thalamus / brainstem arousal systems",
+     "skills": [
+      "sustained_attention"
+     ],
+     "evidence": "limited"
+    }
+   ]
+  },
+  {
+   "id": "esm_famil",
+   "fa": "اسم و فامیل",
+   "en": "Name-Place-Animal-Thing (category word game)",
+   "names": [
+    "اسم و فامیل",
+    "اسم فامیل",
+    "اسم‌وفامیل"
+   ],
+   "names_exact_only": [],
+   "category": "verbal",
+   "players": [
+    2,
+    10
+   ],
+   "age": [
+    7,
+    99
+   ],
+   "minutes": [
+    10,
+    25
+   ],
+   "availability": "common",
+   "materials_fa": "کاغذ و خودکار؛ نسخهٔ شفاهی بدون وسیله",
+   "skills": {
+    "verbal_fluency": 0.9,
+    "orthographic_mapping": 0.6,
+    "processing_speed": 0.6,
+    "cognitive_flexibility": 0.5,
+    "phonological_awareness": 0.5,
+    "response_inhibition": 0.3
+   },
+   "skill_evidence": {
+    "verbal_fluency": "strong",
+    "orthographic_mapping": "moderate",
+    "processing_speed": "moderate",
+    "cognitive_flexibility": "moderate",
+    "phonological_awareness": "moderate",
+    "response_inhibition": "limited"
+   },
+   "evidence": {
+    "construct_engagement": "strong",
+    "training_transfer": "not_studied",
+    "basis_fa": "روانی حرفی و معنایی (یافتن واژه با حرف آغازین و در یک دسته) از تکلیف‌های استاندارد سنجش روانی کلامی و جابه‌جایی بین دسته‌هاست؛ اثر تمرینی خود بازی شناخته نیست.",
+    "refs": [
+     "troyer1997"
+    ]
+   },
+   "cautions_fa": [
+    "نسخهٔ نوشتاری با زمان محدود برای کودک دیسگرافیک یا دیسلکسیک استرس‌زاست؛ نسخهٔ شفاهی را اولویت بدهید.",
+    "دسته‌ها را بر پایهٔ دانش واژگان و فرهنگ کودک انتخاب کنید."
+   ],
+   "modifications": [
+    {
+     "id": "esm_famil_sound",
+     "targets": [
+      "phonological_awareness",
+      "orthographic_mapping"
+     ],
+     "domains": [
+      "spelling",
+      "reading"
+     ],
+     "title": "اسم و فامیلِ صدامحور",
+     "how": "به‌جای یک حرف، یک صدا انتخاب کنید (/s/)؛ کودک واژه‌هایی بگوید که با آن صدا شروع می‌شوند و سپس بگوید با کدام حرف نوشته می‌شوند (س، ص یا ث) و چند مورد را بنویسد.",
+     "ladder": [
+      "گفتن واژه فقط با صدا",
+      "انتخاب حرف از میان دو گزینه",
+      "انتخاب از میان سه گزینه",
+      "نوشتن بدون گزینه"
+     ],
+     "progress_signal": "درصد واژه‌هایی که حرف درست آن‌ها انتخاب می‌شود",
+     "active_ingredient": "آموزش صدا–حرف و بازیابی املا",
+     "ingredient_evidence": "moderate",
+     "wrapper_evidence": "expert_opinion",
+     "session_minutes": 15,
+     "cautions_fa": [],
+     "refs": []
+    },
+    {
+     "id": "esm_famil_oral",
+     "targets": [
+      "verbal_fluency",
+      "cognitive_flexibility"
+     ],
+     "domains": [
+      "language"
+     ],
+     "title": "اسم و فامیلِ شفاهی بدون زمان‌سنج",
+     "how": "همه شفاهی بازی می‌کنند، یک نفر نوشتن امتیازها را بر عهده دارد؛ برای هر حرف یک دسته انتخاب شود و پس از ۴ حرف دسته عوض شود.",
+     "ladder": [
+      "یک دسته",
+      "دو دستهٔ متناوب",
+      "سه دسته با تعویض"
+     ],
+     "progress_signal": "تعداد واژه‌های متفاوت در هر حرف",
+     "active_ingredient": "تمرین روانی کلامی و جابه‌جایی بین دسته‌ها",
+     "ingredient_evidence": "limited",
+     "wrapper_evidence": "expert_opinion",
+     "session_minutes": 12,
+     "cautions_fa": [
+      "تعدیلی برای کاهش بار نوشتن؛ نه جایگزین آموزش املا."
+     ],
+     "refs": []
+    },
+    {
+     "id": "esm_famil_chain",
+     "targets": [
+      "phonological_awareness",
+      "orthographic_mapping"
+     ],
+     "domains": [
+      "reading",
+      "spelling"
+     ],
+     "title": "زنجیرهٔ واژه (حرف آخر)",
+     "how": "هر بازیکن واژه‌ای می‌گوید که با حرف آخر واژهٔ قبلی شروع شود؛ هر واژه روی کارت نوشته و آخرین حرف آن دایره می‌شود.",
+     "ladder": [
+      "بدون نوشتن",
+      "با نوشتن کارت",
+      "بدون حروف غیرچسبان",
+      "با حروف هم‌آوا (س/ص/ث)"
+     ],
+     "progress_signal": "طول زنجیرهٔ درست بدون کمک",
+     "active_ingredient": "تحلیل واجی و تطبیق حرف آخر با صدا",
+     "ingredient_evidence": "moderate",
+     "wrapper_evidence": "expert_opinion",
+     "session_minutes": 12,
+     "cautions_fa": [],
+     "refs": []
+    }
+   ],
+   "brain_regions": [
+    {
+     "region_fa": "شکنج پیشانی تحتانی چپ (ناحیهٔ بروکا)",
+     "region_en": "left inferior frontal gyrus (Broca)",
+     "skills": [
+      "verbal_fluency",
+      "orthographic_mapping",
+      "phonological_awareness"
+     ],
+     "evidence": "strong"
+    },
+    {
+     "region_fa": "قشر کمربندی قدامی (پایش تعارض)",
+     "region_en": "anterior cingulate cortex (ACC)",
+     "skills": [
+      "cognitive_flexibility"
+     ],
+     "evidence": "moderate"
+    },
+    {
+     "region_fa": "شبکهٔ کنترل پیشانی–آهیانه‌ای",
+     "region_en": "frontoparietal control network",
+     "skills": [
+      "processing_speed",
+      "cognitive_flexibility"
+     ],
+     "evidence": "moderate"
+    },
+    {
+     "region_fa": "اتصال پیشانی تحتانی (IFJ)",
+     "region_en": "inferior frontal junction (IFJ)",
+     "skills": [
+      "cognitive_flexibility"
+     ],
+     "evidence": "moderate"
+    },
+    {
+     "region_fa": "قشر گیجگاهی چپ (روانی معنایی)",
+     "region_en": "left temporal cortex (semantic)",
+     "skills": [
+      "verbal_fluency"
+     ],
+     "evidence": "moderate"
+    },
+    {
+     "region_fa": "قشر گیجگاهی–آهیانه‌ای چپ",
+     "region_en": "left temporoparietal cortex",
+     "skills": [
+      "orthographic_mapping",
+      "phonological_awareness"
+     ],
+     "evidence": "moderate"
+    },
+    {
+     "region_fa": "قشر پس‌سری–گیجگاهی شکمی چپ (ناحیهٔ شکل‌گیری کلمهٔ بینایی)",
+     "region_en": "left ventral occipitotemporal cortex (VWFA)",
+     "skills": [
+      "orthographic_mapping"
+     ],
+     "evidence": "moderate"
+    },
+    {
+     "region_fa": "یکپارچگی ماده سفید (مسیرهای پیشانی–آهیانه‌ای و جسم پینه‌ای)",
+     "region_en": "white-matter tract integrity",
+     "skills": [
+      "processing_speed"
+     ],
+     "evidence": "moderate"
+    },
+    {
+     "region_fa": "هستهٔ دم‌دار و عقده‌های قاعده‌ای",
+     "region_en": "caudate / basal ganglia",
+     "skills": [
+      "cognitive_flexibility"
+     ],
+     "evidence": "limited"
+    }
+   ]
+  },
+  {
+   "id": "sudoku",
+   "fa": "سودوکوی کودکان",
+   "en": "Kids sudoku (4×4 / 6×6)",
+   "names": [
+    "سودوکو",
+    "sudoku",
+    "سودوکوی کودکان"
+   ],
+   "names_exact_only": [],
+   "category": "puzzle",
+   "players": [
+    1,
+    2
+   ],
+   "age": [
+    6,
+    99
+   ],
+   "minutes": [
+    5,
+    20
+   ],
+   "availability": "moderate",
+   "materials_fa": "جدول ۴×۴ یا ۶×۶ با نماد، حرف یا شکل",
+   "skills": {
+    "working_memory_visual": 0.7,
+    "sustained_attention": 0.6,
+    "planning": 0.6,
+    "cognitive_flexibility": 0.5,
+    "visual_discrimination": 0.4,
+    "response_inhibition": 0.4
+   },
+   "skill_evidence": {
+    "working_memory_visual": "limited",
+    "sustained_attention": "limited",
+    "planning": "limited",
+    "cognitive_flexibility": "limited",
+    "visual_discrimination": "limited",
+    "response_inhibition": "limited"
+   },
+   "evidence": {
+    "construct_engagement": "limited",
+    "training_transfer": "not_studied",
+    "basis_fa": "شواهد مستقیمی برای سودوکو شناخته نیست؛ نگاشت از تحلیل تکلیف (نگهداری محدودیت‌ها و حذف گزینه‌ها) است.",
+    "refs": []
+   },
+   "cautions_fa": [
+    "از ۴×۴ با نماد شروع کنید؛ ۹×۹ برای اغلب کودکان ابتدایی زیاد است."
+   ],
+   "modifications": [
+    {
+     "id": "sudoku_letters",
+     "targets": [
+      "visual_discrimination",
+      "orthographic_mapping"
+     ],
+     "domains": [
+      "reading"
+     ],
+     "title": "سودوکوی حرفی",
+     "how": "به‌جای عدد، ۴ حرف هم‌شکل (مثلاً ب پ ت ن) در جدول ۴×۴ قرار دهید؛ در هر سطر، ستون و جعبهٔ ۲×۲ هر حرف یک‌بار بیاید.",
+     "ladder": [
+      "با شکل‌های ساده",
+      "با ۴ حرف غیرهم‌شکل",
+      "با ۴ حرف هم‌شکل",
+      "۶×۶"
+     ],
+     "progress_signal": "تعداد جدول‌های درست‌حل‌شده بدون راهنما",
+     "active_ingredient": "تمایز نویسه‌های هم‌شکل با تکرار",
+     "ingredient_evidence": "limited",
+     "wrapper_evidence": "expert_opinion",
+     "session_minutes": 12,
+     "cautions_fa": [],
+     "refs": []
+    },
+    {
+     "id": "sudoku_strategy",
+     "targets": [
+      "working_memory_visual",
+      "planning"
+     ],
+     "domains": [
+      "attention"
+     ],
+     "title": "سودوکوی راهبردی",
+     "how": "پیش از پر کردن هر خانه، کودک بلند بگوید «این سطر چه ندارد؟ این ستون چه ندارد؟» سپس تنها گزینهٔ ممکن را بنویسد.",
+     "ladder": [
+      "مربی می‌پرسد",
+      "کودک خودش می‌پرسد",
+      "فقط برای خانه‌های سخت"
+     ],
+     "progress_signal": "تعداد خانه‌های حل‌شده با استدلال بیان‌شده",
+     "active_ingredient": "آموزش راهبرد کلامی گام‌به‌گام",
+     "ingredient_evidence": "limited",
+     "wrapper_evidence": "expert_opinion",
+     "session_minutes": 12,
+     "cautions_fa": [],
+     "refs": []
+    }
+   ],
+   "brain_regions": [
+    {
+     "region_fa": "قشر کمربندی قدامی (پایش تعارض)",
+     "region_en": "anterior cingulate cortex (ACC)",
+     "skills": [
+      "cognitive_flexibility"
+     ],
+     "evidence": "limited"
+    },
+    {
+     "region_fa": "هستهٔ دم‌دار و عقده‌های قاعده‌ای",
+     "region_en": "caudate / basal ganglia",
+     "skills": [
+      "planning",
+      "cognitive_flexibility"
+     ],
+     "evidence": "limited"
+    },
+    {
+     "region_fa": "قشر پیش‌پیشانی پشتی‌جانبی (dlPFC)",
+     "region_en": "dorsolateral prefrontal cortex (dlPFC)",
+     "skills": [
+      "working_memory_visual",
+      "planning"
+     ],
+     "evidence": "limited"
+    },
+    {
+     "region_fa": "شبکهٔ کنترل پیشانی–آهیانه‌ای",
+     "region_en": "frontoparietal control network",
+     "skills": [
+      "cognitive_flexibility"
+     ],
+     "evidence": "limited"
+    },
+    {
+     "region_fa": "اتصال پیشانی تحتانی (IFJ)",
+     "region_en": "inferior frontal junction (IFJ)",
+     "skills": [
+      "cognitive_flexibility"
+     ],
+     "evidence": "limited"
+    },
+    {
+     "region_fa": "شیار داخل آهیانه‌ای و قشر آهیانه‌ای خلفی",
+     "region_en": "intraparietal sulcus / posterior parietal cortex",
+     "skills": [
+      "working_memory_visual",
+      "planning"
+     ],
+     "evidence": "limited"
+    },
+    {
+     "region_fa": "شبکهٔ توجه پیشانی–آهیانه‌ای راست",
+     "region_en": "right frontoparietal attention network",
+     "skills": [
+      "sustained_attention"
+     ],
+     "evidence": "limited"
+    },
+    {
+     "region_fa": "تالاموس و سیستم‌های برانگیختگی ساقهٔ مغز",
+     "region_en": "thalamus / brainstem arousal systems",
+     "skills": [
+      "sustained_attention"
+     ],
+     "evidence": "limited"
+    }
+   ]
+  },
+  {
+   "id": "connect4",
+   "fa": "چهار در یک ردیف",
+   "en": "Connect Four",
+   "names": [
+    "چهار در یک ردیف",
+    "کانکت فور",
+    "connect four",
+    "connect 4"
+   ],
+   "names_exact_only": [],
+   "category": "board",
+   "players": [
+    2,
+    2
+   ],
+   "age": [
+    5,
+    99
+   ],
+   "minutes": [
+    5,
+    15
+   ],
+   "availability": "moderate",
+   "materials_fa": "تخته و مهره‌های چهار در یک ردیف",
+   "skills": {
+    "planning": 0.7,
+    "working_memory_visual": 0.5,
+    "sustained_attention": 0.5,
+    "visuospatial_reasoning": 0.5,
+    "cognitive_flexibility": 0.5,
+    "response_inhibition": 0.4
+   },
+   "skill_evidence": {
+    "planning": "limited",
+    "working_memory_visual": "limited",
+    "sustained_attention": "limited",
+    "visuospatial_reasoning": "limited",
+    "cognitive_flexibility": "limited",
+    "response_inhibition": "limited"
+   },
+   "evidence": {
+    "construct_engagement": "limited",
+    "training_transfer": "not_studied",
+    "basis_fa": "شواهد مستقیمی برای این بازی شناخته نیست؛ نگاشت از تحلیل تکلیف (پیش‌بینی حرکت حریف) است.",
+    "refs": []
+   },
+   "cautions_fa": [
+    "بازی دونفره است؛ حریف خیلی قوی انگیزه را کم می‌کند."
+   ],
+   "modifications": [
+    {
+     "id": "connect4_stop",
+     "targets": [
+      "response_inhibition",
+      "planning"
+     ],
+     "domains": [
+      "attention"
+     ],
+     "title": "چهار در یک ردیف: توقف و بررسی",
+     "how": "پیش از انداختن مهره، کودک ۳ ثانیه مکث و ردیف‌های تهدیدآمیز حریف را نشان دهد؛ سپس مهره را بیندازد.",
+     "ladder": [
+      "مربی «ایست» می‌گوید",
+      "کودک خودش مکث می‌کند",
+      "بدون یادآوری"
+     ],
+     "progress_signal": "تعداد دفعاتی که تهدید حریف را از دست می‌دهد",
+     "active_ingredient": "خودپایشی «توقف–فکر–عمل»",
+     "ingredient_evidence": "moderate",
+     "wrapper_evidence": "expert_opinion",
+     "session_minutes": 10,
+     "cautions_fa": [],
+     "refs": []
+    },
+    {
+     "id": "connect4_ifthen",
+     "targets": [
+      "planning",
+      "cognitive_flexibility"
+     ],
+     "domains": [
+      "attention"
+     ],
+     "title": "چهار در یک ردیف: اگر… آنگاه",
+     "how": "پیش از هر حرکت، کودک جملهٔ شرطی بسازد: «اگر من اینجا بیندازم، آنگاه او احتمالاً…»؛ و در صورت تغییر وضعیت، برنامهٔ خود را به‌روز کند.",
+     "ladder": [
+      "یک جملهٔ شرطی",
+      "دو گام جلوتر",
+      "اصلاح برنامه پس از حرکت غیرمنتظره"
+     ],
+     "progress_signal": "تعداد جمله‌های شرطی منطقی در یک بازی",
+     "active_ingredient": "برنامه‌ریزی شرطی (اگر… آنگاه…) و بیان کلامی",
+     "ingredient_evidence": "moderate",
+     "wrapper_evidence": "expert_opinion",
+     "session_minutes": 10,
+     "cautions_fa": [],
+     "refs": []
+    }
+   ],
+   "brain_regions": [
+    {
+     "region_fa": "قشر کمربندی قدامی (پایش تعارض)",
+     "region_en": "anterior cingulate cortex (ACC)",
+     "skills": [
+      "cognitive_flexibility"
+     ],
+     "evidence": "limited"
+    },
+    {
+     "region_fa": "هستهٔ دم‌دار و عقده‌های قاعده‌ای",
+     "region_en": "caudate / basal ganglia",
+     "skills": [
+      "planning",
+      "cognitive_flexibility"
+     ],
+     "evidence": "limited"
+    },
+    {
+     "region_fa": "مسیر پشتی بینایی",
+     "region_en": "dorsal visual stream",
+     "skills": [
+      "visuospatial_reasoning"
+     ],
+     "evidence": "limited"
+    },
+    {
+     "region_fa": "قشر پیش‌پیشانی پشتی‌جانبی (dlPFC)",
+     "region_en": "dorsolateral prefrontal cortex (dlPFC)",
+     "skills": [
+      "planning",
+      "working_memory_visual"
+     ],
+     "evidence": "limited"
+    },
+    {
+     "region_fa": "شبکهٔ کنترل پیشانی–آهیانه‌ای",
+     "region_en": "frontoparietal control network",
+     "skills": [
+      "cognitive_flexibility"
+     ],
+     "evidence": "limited"
+    },
+    {
+     "region_fa": "اتصال پیشانی تحتانی (IFJ)",
+     "region_en": "inferior frontal junction (IFJ)",
+     "skills": [
+      "cognitive_flexibility"
+     ],
+     "evidence": "limited"
+    },
+    {
+     "region_fa": "شیار داخل آهیانه‌ای و قشر آهیانه‌ای خلفی",
+     "region_en": "intraparietal sulcus / posterior parietal cortex",
+     "skills": [
+      "planning",
+      "working_memory_visual",
+      "visuospatial_reasoning"
+     ],
+     "evidence": "limited"
+    },
+    {
+     "region_fa": "شبکهٔ توجه پیشانی–آهیانه‌ای راست",
+     "region_en": "right frontoparietal attention network",
+     "skills": [
+      "sustained_attention"
+     ],
+     "evidence": "limited"
+    },
+    {
+     "region_fa": "تالاموس و سیستم‌های برانگیختگی ساقهٔ مغز",
+     "region_en": "thalamus / brainstem arousal systems",
+     "skills": [
+      "sustained_attention"
+     ],
+     "evidence": "limited"
+    }
+   ]
+  },
+  {
+   "id": "hopscotch",
+   "fa": "لی‌لی",
+   "en": "Hopscotch",
+   "names": [
+    "بازی لی‌لی",
+    "لی لی بازی",
+    "hopscotch"
+   ],
+   "names_exact_only": [
+    "لی‌لی"
+   ],
+   "category": "physical",
+   "players": [
+    1,
+    6
+   ],
+   "age": [
+    4,
+    12
+   ],
+   "minutes": [
+    5,
+    20
+   ],
+   "availability": "common",
+   "materials_fa": "گچ یا نوار چسب روی زمین",
+   "skills": {
+    "gross_motor_coordination": 0.85,
+    "number_sense": 0.5,
+    "response_inhibition": 0.3,
+    "planning": 0.3,
+    "working_memory_visual": 0.3
+   },
+   "skill_evidence": {
+    "gross_motor_coordination": "moderate",
+    "number_sense": "limited",
+    "response_inhibition": "limited",
+    "planning": "limited",
+    "working_memory_visual": "limited"
+   },
+   "evidence": {
+    "construct_engagement": "limited",
+    "training_transfer": "not_studied",
+    "basis_fa": "شواهد مستقیمی برای لی‌لی شناخته نیست؛ ارزش اصلی آن بازی حرکتی بدون کاغذ برای تمرین آسان در خانه است.",
+    "refs": []
+   },
+   "cautions_fa": [
+    "سطح لغزنده یا ناهموار را بررسی کنید.",
+    "اگر هماهنگی حرکتی ضعیف است، پرش را با گام‌برداشتن جایگزین کنید."
+   ],
+   "modifications": [
+    {
+     "id": "hopscotch_letters",
+     "targets": [
+      "orthographic_mapping",
+      "gross_motor_coordination"
+     ],
+     "domains": [
+      "reading",
+      "spelling"
+     ],
+     "title": "لی‌لی حرفی",
+     "how": "در خانه‌ها حروف (مثلاً س ص ث) بنویسید؛ کودک روی هر خانه که می‌رسد نام حرف، صدا و یک واژه با آن حرف را بگوید.",
+     "ladder": [
+      "نام حرف",
+      "نام و صدا",
+      "نام، صدا و واژه",
+      "املای واژه با گچ در خانه‌ها"
+     ],
+     "progress_signal": "درصد پاسخ‌های درست در مسیر رفت و برگشت",
+     "active_ingredient": "تمرین چندحسی نام و صدای حرف (حرکتی–شنیداری–دیداری)",
+     "ingredient_evidence": "limited",
+     "wrapper_evidence": "expert_opinion",
+     "session_minutes": 12,
+     "cautions_fa": [],
+     "refs": []
+    },
+    {
+     "id": "hopscotch_count",
+     "targets": [
+      "number_sense"
+     ],
+     "domains": [
+      "math"
+     ],
+     "title": "لی‌لی عددی",
+     "how": "خانه‌ها را عددگذاری کنید؛ کودک هنگام پرش رو به جلو و عقب بشمارد، یا با قدم‌های ۲تایی و ۵تایی (شمارش پرشی) حرکت کند.",
+     "ladder": [
+      "شمارش ۱ تا ۱۰",
+      "شمارش معکوس",
+      "شمارش ۲تایی",
+      "شمارش ۵تایی"
+     ],
+     "progress_signal": "شمارش پرشی درست بدون کمک",
+     "active_ingredient": "شمارش پرشی با حرکت بدن",
+     "ingredient_evidence": "limited",
+     "wrapper_evidence": "expert_opinion",
+     "session_minutes": 10,
+     "cautions_fa": [],
+     "refs": []
+    }
+   ],
+   "brain_regions": [
+    {
+     "region_fa": "هستهٔ دم‌دار و عقده‌های قاعده‌ای",
+     "region_en": "caudate / basal ganglia",
+     "skills": [
+      "gross_motor_coordination"
+     ],
+     "evidence": "moderate"
+    },
+    {
+     "region_fa": "مخچه",
+     "region_en": "cerebellum",
+     "skills": [
+      "gross_motor_coordination"
+     ],
+     "evidence": "moderate"
+    },
+    {
+     "region_fa": "قشر حرکتی و پیش‌حرکتی",
+     "region_en": "primary motor and premotor cortex",
+     "skills": [
+      "gross_motor_coordination"
+     ],
+     "evidence": "moderate"
+    },
+    {
+     "region_fa": "شیار داخل آهیانه‌ای دوطرفه (IPS)",
+     "region_en": "bilateral intraparietal sulcus (IPS)",
+     "skills": [
+      "number_sense"
+     ],
+     "evidence": "limited"
+    }
+   ]
+  }
+ ]
+}
